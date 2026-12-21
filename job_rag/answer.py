@@ -1,4 +1,6 @@
-"""整理成答案：把公開事實段落交給 DeepSeek，回附出處的答案。LLM 呼叫只在這裡。"""
+"""整理成答案：把公開事實段落交給 LLM，回附出處的答案。LLM 呼叫只在這裡。
+JOB_RAG_LLM 選回答模型：deepseek（預設，原本的設定）或 ollama（本機 Ollama 的 OpenAI 相容端點，模型由 JOB_RAG_OLLAMA_MODEL 指定，
+例如 TAIDE；非中國大陸模型版本用這個，見 README「非中國模型版本」）。"""
 import json
 import os
 import re
@@ -10,6 +12,8 @@ URL = "https://api.deepseek.com/chat/completions"  # https://api-docs.deepseek.c
 DEFAULT_MODEL = "deepseek-flash"  # 官方文件：由 DeepSeek-V4.1-Flash-1017 提供；可用 DEEPSEEK_MODEL 覆寫
 NOT_FOUND = "查無"
 TIMEOUT = 30
+OLLAMA_URL = "http://127.0.0.1:11434/v1/chat/completions"  # https://docs.ollama.com/api/openai-compatibility ；可用 OLLAMA_HOST 改主機
+OLLAMA_TIMEOUT = 180  # 本機模型第一次要載入顯示卡，比雲端慢；沒設輸出上限，模型重複輸出時會等到逾時（見 README 非中國模型版本）
 SYSTEM = (
     "你只能根據使用者提供的編號段落，用繁體中文白話回答問題。引用時標註段落編號，例如 [1]。"
     f"段落沒有答案時，只回「{NOT_FOUND}」兩個字，不要猜測或補充。"
@@ -83,28 +87,40 @@ def answer(question: str, hits: list[dict], post=_post, env_file=".env", history
     used = hits
     if not used:
         return {"answer": NOT_FOUND, "sources": []}
-    key = _key(env_file)
     context = (chr(10) * 2).join(format_source(i, h) for i, h in enumerate(used, 1))
     body = {
-        "model": os.environ.get("DEEPSEEK_MODEL") or DEFAULT_MODEL,
         "messages": [{"role": "system", "content": SYSTEM + (CROSS_RULES if cross else "")},
                      {"role": "user", "content": f"{history_block(history)}段落：\n{context}\n\n問題：{question}"}],
-        "thinking": {"type": "disabled"},
         "stream": False,
     }
+    llm = os.environ.get("JOB_RAG_LLM", "deepseek")
+    if llm == "ollama":
+        name, model = "Ollama", os.environ.get("JOB_RAG_OLLAMA_MODEL", "").strip()
+        if not model:
+            raise AnswerError("未設定 JOB_RAG_OLLAMA_MODEL：請填本機 Ollama 的模型名稱")
+        host = os.environ.get("OLLAMA_HOST", "").strip()
+        url = f"{host if host.startswith('http') else 'http://' + host}/v1/chat/completions" if host else OLLAMA_URL
+        headers, timeout = {"Content-Type": "application/json"}, OLLAMA_TIMEOUT
+    elif llm == "deepseek":
+        name, model, url, timeout = "DeepSeek", os.environ.get("DEEPSEEK_MODEL") or DEFAULT_MODEL, URL, TIMEOUT
+        headers = {"Content-Type": "application/json", "Authorization": f"Bearer {_key(env_file)}"}
+        body["thinking"] = {"type": "disabled"}
+    else:
+        raise AnswerError(f"JOB_RAG_LLM 只能是 deepseek 或 ollama，收到 {llm}")
+    body["model"] = model
     try:
-        resp = post(URL, {"Content-Type": "application/json", "Authorization": f"Bearer {key}"}, body, TIMEOUT)
+        resp = post(url, headers, body, timeout)
     except urllib.error.HTTPError as e:
-        why = {401: "金鑰錯誤", 402: "餘額不足"}.get(e.code, f"HTTP {e.code}")
-        raise AnswerError(f"DeepSeek 回報錯誤：{why}") from e
+        why = {401: "金鑰錯誤", 402: "餘額不足", 404: "找不到模型"}.get(e.code, f"HTTP {e.code}")
+        raise AnswerError(f"{name} 回報錯誤：{why}") from e
     except (urllib.error.URLError, TimeoutError, OSError) as e:
-        raise AnswerError(f"無法連到 DeepSeek（逾時或無網路）：{e}") from e
+        raise AnswerError(f"無法連到 {name}（{'逾時或沒有啟動' if llm == 'ollama' else '逾時或無網路'}）：{e}") from e
     except ValueError as e:  # 回 200 但不是 JSON（HTML、空白、截斷）
-        raise AnswerError("DeepSeek 回應格式不符") from e
+        raise AnswerError(f"{name} 回應格式不符") from e
     try:
         text = resp["choices"][0]["message"]["content"].strip()
     except (KeyError, IndexError, TypeError, AttributeError) as e:
-        raise AnswerError("DeepSeek 回應格式不符") from e
+        raise AnswerError(f"{name} 回應格式不符") from e
     extra = {"usage": u} if (u := _usage(resp)) else {}
     if not text or text == NOT_FOUND:
         return {"answer": NOT_FOUND, "sources": []} | extra

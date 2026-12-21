@@ -365,7 +365,7 @@ def api_search():
         return _tag({"status": "error", "message": f"搜尋失敗：{e}"}), 500
     search_ms = _ms(t0)
     keep = ("company", "file", "heading_path", "text", "also_in")
-    scored = retrieval.DEFAULT_METHOD == "bge-m3"  # 只有 bge-m3 的相似度有「分數／門檻」可比；其他方式不帶，不編
+    scored = retrieval.DEFAULT_METHOD == retrieval.EMBED  # 只有嵌入模型的相似度有「分數／門檻」可比；其他方式不帶，不編
     low = _low_cross(hits) if cross else _low(hits, company)
     return _tag({"status": "low" if low else "ok", "company": company or "", "detected": detected, "expanded": rq != q.strip(), "cross": cross, "per": retrieval.PER_COMPANY if cross else 0,
                  "threshold": retrieval.CROSS_FLOOR if cross else _thr(company), "search_ms": search_ms,
