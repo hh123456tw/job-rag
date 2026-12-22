@@ -5,7 +5,7 @@
   report    寫 eval/results_heldout_nc.txt／.json，並和 DeepSeek 版（eval/results_ragas_sonnet.json）並列
 主服務要用非中國模型啟動，例如：
   set "JOB_RAG_EMBED=gemma-taide" & set "JOB_RAG_LLM=ollama" & set "JOB_RAG_OLLAMA_MODEL=gemma3-taide-12b" & set "JOB_RAG_PORT=5001" & python -X utf8 app.py
-python -X utf8 eval/run_heldout_nc.py answers|contexts|report [--base http://127.0.0.1:5001] [--model 名稱]
+python -X utf8 eval/run_heldout_nc.py answers|contexts|report [--base http://127.0.0.1:5001] [--model 名稱] [--tag nc2 --prompt gemma2]
 .venv-ragas/Scripts/python -X utf8 eval/run_heldout_nc.py score [--workers 6]
 RAGAS 的嵌入沿用本機 bge-m3（ragas_judge._embed_fn），和舊版同一把尺：它只是評分工具，不是交付系統的一部分。"""
 import argparse
@@ -16,16 +16,25 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(Path(__file__).parent))
-SRC = ROOT / "eval/results_heldout_answers_nc.json"
-V2 = ROOT / "eval/results_heldout_answers_nc_v2.json"
-PROG = ROOT / "dist/logs/ragas_sonnet_nc_progress.json"
-OUT = ROOT / "eval/results_heldout_nc"
+TAG = "nc"  # --tag：nc 是第一輪，nc2 是第二輪（調參後的設定）；各寫各的檔，第一輪的結果不動
+
+
+def _paths(tag):
+    global SRC, V2, PROG, OUT, TAG
+    TAG = tag
+    SRC = ROOT / f"eval/results_heldout_answers_{tag}.json"
+    V2 = ROOT / f"eval/results_heldout_answers_{tag}_v2.json"
+    PROG = ROOT / f"dist/logs/ragas_sonnet_{tag}_progress.json"
+    OUT = ROOT / f"eval/results_heldout_{tag}"
+
+
+_paths(TAG)
 OLD = ROOT / "eval/results_ragas_sonnet.json"
 OLD_ROWS = ROOT / "eval/results_heldout_answers_v2.json"  # DeepSeek＋bge-m3 版的答案（同一份題組）
 NOT_FOUND = "查無"
 METRICS = ("faithfulness", "answer_relevancy")
 # 人工讀答案後寫（2026-12-22，只讀了下面列的題；是推論，不是評審的原話）
-MANUAL = {
+MANUALS = {"nc": {
     "不可回答題給了答案的 11 題": "9 題實際上是拒答，只是沒照提示只回「查無」兩字（g010、g011、g021、g022、g032、g033、g043、g087、g099）；"
         "g100 每家都寫「沒有提到」，開頭卻寫「以下是每週只上四天班的公司」，前後矛盾；g044 說神通資訊「提供員工生育補助」，沒有回語料核對，可能無依據。"
         "照字面規則（只回查無才算拒答）是 5/18；把語意上的拒答也算進去約 14/18。DeepSeek 版的 17/18 是照字面規則算的。",
@@ -33,7 +42,14 @@ MANUAL = {
         "g020、g048、g062、g065 同樣是評估程式等 90 秒沒回應，推測是同樣的重複輸出（沒有逐題重跑）。g055、g072 引用了不存在的段落編號（g055 一路編到 [175]），被引用檢查擋下。",
     "忠實度低的題（只看了 g038、g026）": "g038 同一句話對 5 個段落各重寫一次，還把兩件事（MiEcoMatrix 與 MiCart）混成一句；"
         "g026 在段落之外加了一般常識（招募、績效、薪資…）。其餘 27 題沒有逐題看。",
-}
+}, "nc2": {
+    "不可回答題給了答案的 7 題": "7 題都說資料沒有提到（語意上是拒答），但沒有照規定只回「查無」。加上照規定拒答的 8 題，語意上的拒答是 15/18；"
+        "其餘 3 題是生成失敗（g032、g100 用完輸出上限，g044 引用不存在的段落），被擋下，沒有給出假答案。",
+    "生成失敗的 5 題": "g068、g091 是 Ollama 連不上自己的 llama-server（server.log：connectex 逾時）而回 HTTP 500，模型沒有產出；獨立測試題只跑一次，所以沒有重跑，算失敗。g032、g100、g044 見上一條。",
+    "附了引用但內容錯（看了忠實度低於 0.5 的 10 題，其中 g028、g062、g030、g075 對過段落）": "g028 段落 [1] 說講多 Agent 協作的是王麒詳，答案寫成馬正維；g062 引用的段落 [1] 沒有提到智慧牧羊犬，答案卻把別的獎寫成它的；"
+        "g075 把資安監控等不相關的職缺列成車聯網職缺，又漏掉段落 [1] 的正確職缺；g030 只說「有」，沒有列出職缺。沒附引用變少，不代表引用都對。",
+    "沒附引用的 7 題": "g053 寫成 [2,3]，計數只認 [2] 這種寫法，所以算沒附引用；app 的引用檢查也不會檢查 [2,3] 這種寫法。其餘 6 題真的沒附。",
+}}
 
 
 def answers(a):
@@ -48,9 +64,9 @@ def contexts(a):
     h.SRC, h.V2 = SRC, V2
     h.contexts(a)
     d = json.loads(V2.read_text(encoding="utf-8"))
-    d["note"] = (f"單次執行；答案由 {a.model} 產生（本機 Ollama），檢索 {a.embed}，可能隨機。"
+    d["note"] = (f"單次執行；答案由 {a.model} 產生（本機 Ollama，JOB_RAG_PROMPT={a.prompt}），檢索 {a.embed}，可能隨機。"
                  "contexts 由 /api/search 重取並與該次答案的出處比對。")
-    d["generator"], d["embed"] = a.model, a.embed
+    d["generator"], d["embed"], d["prompt"] = a.model, a.embed, a.prompt
     V2.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
@@ -84,6 +100,7 @@ def _side(rows):
 
 def report(a):
     from run_ragas_gpt import _boot
+    MANUAL = MANUALS.get(TAG, {})
     rows = json.loads(V2.read_text(encoding="utf-8"))
     gen, embed = rows.get("generator", "?"), rows.get("embed", "?")
     rows = rows["rows"]
@@ -134,5 +151,8 @@ if __name__ == "__main__":
     ap.add_argument("--model", default="?")
     ap.add_argument("--embed", default="embeddinggemma-GTAIDE-300m-2605")
     ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--tag", default="nc", choices=["nc", "nc2"])
+    ap.add_argument("--prompt", default="default", help="主服務用的 JOB_RAG_PROMPT，只寫進結果檔的說明")
     a = ap.parse_args()
+    _paths(a.tag)
     sys.exit({"answers": answers, "contexts": contexts, "score": score, "report": report}[a.phase](a))
