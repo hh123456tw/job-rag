@@ -1,0 +1,4336 @@
+{
+ "note": "單次執行；答案由 DeepSeek 產生，可能隨機。",
+ "deepseek_calls": 94,
+ "rows": [
+  {
+   "id": "g001",
+   "set": "questions_heldout",
+   "question": "台灣大哥大E161系統維運工程師一般年薪多少？",
+   "company": "台灣大哥大",
+   "answerable": true,
+   "top_score": 0.5673753619194031,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "台灣大哥大",
+   "cross": false,
+   "answer": "[1] 台灣大哥大E161系統維運工程師一般年薪約77~95萬。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > E161 系統維運工程師（93hps）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I162 科技服務管理暨維運工程師（8slgk）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I96 資深基礎架構整合工程師（8xjap）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I66 Java應用系統工程師（803gw）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > 新鮮人徵才計畫-資訊類（7lmd9）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g002",
+   "set": "questions_heldout",
+   "question": "台灣大哥大HIPO資訊招募高中畢業能報嗎？",
+   "company": "台灣大哥大",
+   "answerable": true,
+   "top_score": 0.5232940316200256,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "台灣大哥大",
+   "cross": false,
+   "answer": "[1]\n台灣大哥大股份有限公司的 HIPO 疾行軍招募計畫-資訊類（7m38q）職缺，招募對象為高中畢業生，因此，高中畢業生可以應徵此職缺。\n\n[2]\n台灣大哥大股份有限公司的 HIPO 疾行軍招募計畫-資訊類（7m38q）職缺，招募對象為高中畢業生，因此，高中畢業生可以應徵此職缺。\n\n[3]\n台灣大哥大股份有限公司在 104 上目前收錄的軟體、AI、資料相關職缺，包括 HIPO 疾行軍招募計畫-資訊類（7m38q）等 49 筆職缺。這些職缺的職務內容涵蓋 AI 應用開發、雲端系統、大數據處理與 App 服務，以及系統測試、資料建模與 M+ 創新模組開發。\n\n[4]\n台灣大哥大股份有限公司的【Taiwan Mobile Internship】IT Tech Genius Internship Program（80paa）職缺，招募對象為不限國籍、不限學歷、不限經驗的求職者，因此，高中畢業生可以應徵此職缺。\n\n[5]\n台灣大哥大股份有限公司的 新鮮人徵才計畫-資訊類（7lmd9）職缺，招募對象為不限國籍、不限學歷、不限經驗的求職者，因此，高中畢業生可以應徵此職缺。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > HIPO疾行軍招募計畫-資訊類（7m38q）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > 【Taiwan Mobile Internship】IT Tech Genius Internship Program（80paa）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > 新鮮人徵才計畫-資訊類（7lmd9）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g003",
+   "set": "questions_heldout",
+   "question": "台灣大哥大總部落在台北哪一區？",
+   "company": "台灣大哥大",
+   "answerable": true,
+   "top_score": 0.5146856307983398,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "台灣大哥大",
+   "cross": false,
+   "answer": "[1] 台灣大哥大總部位於台北市信義區。\n[2] 台灣大哥大與台灣之星合併後，網內用戶擴大近千萬戶。\n[3] 台灣大哥大在 2026 年 11 月 12 日第 5 度通過運動企業認證，獲頒「金質榮譽企業」。\n[4] 台灣大哥大的法人全名為台灣大哥大股份有限公司，股票代號為 3045，資本額為 600 億元，實收資本額約 372.33 億元。\n[5] 台灣大哥大在 2026 年 11 月 17 日在 104 人力銀行上發布 D467 用戶行為分析人員的職缺。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "基本資料 > 官網呈現的事業組成與徵才入口"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "基本資料 > 與台灣之星合併（2023-12-01 生效）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > HIPO疾行軍招募計畫-資訊類（7m38q）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "1. 基本資料"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > D467 用戶行為分析人員（6k2q4）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g004",
+   "set": "questions_heldout",
+   "question": "台灣大哥大MyAgent底層核心叫什麼？",
+   "company": "台灣大哥大",
+   "answerable": true,
+   "top_score": 0.4972178041934967,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "台灣大哥大",
+   "cross": false,
+   "answer": "[1] MyAgent 的核心是自研的 GenAIus。\n[2] 台灣大哥大在 2026 年第一季 AI 與雲服務相關營收年增 471%，AIDC 與算力年增 87%。\n[3] 台灣大哥大在 2026 年第一季 AI 與雲服務相關營收年增 471%，AIDC 與算力年增 87%。\n[4] 台灣大哥大在 2026 年第一季 AI 與雲服務相關營收年增 471%，AIDC 與算力年增 87%。\n[5] 台灣大哥大官網載明公司總部在台北市信義區，股票代碼 3045，核心理念是「創造最佳客戶使用經驗」，業務涵蓋通訊與媒體服務。官網把客群分成個人、家庭、企業、中小企業四類，各有獨立入口。官網提到的品牌與關係企業包括「OP 響樂生活」、台灣大寬頻，以及台信電訊；台信電訊是 2026 年收購精誠資訊的出資主體。官網在 2026-11 的消息有：11-12 召開 115 年第三季法說會；11-12 第 5 度通過運動企業認證，獲頒「金質榮譽企業」；11-17 台灣大運動家族在名古屋亞洲運動會共獲 9 面獎牌（1 金、1 銀、7 銅）。官網另設「菁英招募」與「公司福利」入口，連到公司的人資系統 hrweb.taiwanmobile.com。官網首頁沒有列出沿革與員工數，只提供「大事紀」與「榮耀紀事」的連結。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "技術堆疊 > MyAgent 企業 AI 代理平台與工程師規模"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "8. 近一年新聞（2025-11 至 2026-11）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "3. 報名部門在做什麼（企業服務應用部）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "基本資料 > 官網呈現的事業組成與徵才入口"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g005",
+   "set": "questions_heldout",
+   "question": "台灣大哥大OP開店包主要賣給哪類企業？",
+   "company": "台灣大哥大",
+   "answerable": true,
+   "top_score": 0.4612044095993042,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "台灣大哥大",
+   "cross": false,
+   "answer": "[1] 台灣大哥大OP開店包主要賣給中小企業。\n[2] 台灣大哥大官網客群分為個人、家庭、企業、中小企業四類，OP開店包是中小企業客群的一站式方案。\n[3] 台灣大哥大2025年全年營收中，企業服務營收年增26%，但文中未特別指出OP開店包在企業服務中的占比。\n[4] 台灣大哥大2025年全年營收中，企業服務營收年增26%，但文中未特別指出OP開店包在企業服務中的占比。\n[5] 台灣大哥大官網客群分為個人、家庭、企業、中小企業四類，OP開店包是中小企業客群的一站式方案。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "業務與財務 > 2026 年第三季企業服務與新科技事業"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "基本資料 > 官網呈現的事業組成與徵才入口"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "2. 業務與財務"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "1. 基本資料"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g006",
+   "set": "questions_heldout",
+   "question": "台灣大哥大2026年打算花多少資本預算？",
+   "company": "台灣大哥大",
+   "answerable": true,
+   "top_score": 0.6106250882148743,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "台灣大哥大",
+   "cross": false,
+   "answer": "[1] 台灣大哥大2026年預計資本支出為82.4億元，其中電信61.3億元、有線電視10.3億元、momo與其他事業10.8億元。\n[2] 台灣大哥大2026年前三季累計營收1,495.8億元，年增5.36%；EBITDA 341.65億元，年增7.53%；稅後純益129.5億元，年增22.87%；EPS 4.26元。\n[3] 台灣大哥大2025年企業客戶營收年增26%，AI算力服務、AI Coding超過50%。\n[4] 台灣大哥大2020至2025年電信服務營收由450億元增至639億元，成長42%；合併營收由1,329億元增至1,988億元，成長50%；營業利益由161億元增至215億元，成長34%。\n[5] 台灣大哥大2025年EPS 4.77元，營收年減0.31%。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "業務與財務 > 2025 年第四季與全年細項"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "業務與財務 > 2026 年第三季電信本業"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "2. 業務與財務"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "業務與財務 > 「黃金十年」宣示與 2020–2025 趨勢"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "8. 近一年新聞（2025-11 至 2026-11）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g007",
+   "set": "questions_heldout",
+   "question": "台灣大哥大2026年找誰合作手機直連衛星？",
+   "company": "台灣大哥大",
+   "answerable": true,
+   "top_score": 0.6869974732398987,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "台灣大哥大",
+   "cross": false,
+   "answer": "台灣大哥大在 2026 年 3 月 2 日與 AST SpaceMobile 簽署「低軌衛星通訊服務策略合作備忘錄」，合作推動太空基地台與既有行動網路協同運作，強化全時全地連網與通訊韌性。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "近一年新聞 > 2026-03-02 與 AST SpaceMobile 簽署低軌衛星合作備忘錄"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "基本資料 > 與台灣之星合併（2023-12-01 生效）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "業務與財務 > 2026 年第三季電信本業"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "基本資料 > 官網呈現的事業組成與徵才入口"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "業務與財務 > 「黃金十年」宣示與 2020–2025 趨勢"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g008",
+   "set": "questions_heldout",
+   "question": "台灣大哥大有哪些專做手機App的工程師缺？",
+   "company": "台灣大哥大",
+   "answerable": true,
+   "top_score": 0.5947078466415405,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "台灣大哥大",
+   "cross": false,
+   "answer": null,
+   "answer_status": "error",
+   "sources": [],
+   "date": "2026-12-22",
+   "run": 1,
+   "error": "連線失敗：timed out"
+  },
+  {
+   "id": "g009",
+   "set": "questions_heldout",
+   "question": "台灣大哥大哪些職缺要開發FreeSWITCH？",
+   "company": "台灣大哥大",
+   "answerable": true,
+   "top_score": 0.6221035718917847,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "台灣大哥大",
+   "cross": false,
+   "answer": "根據所提供的資訊，台灣大哥大在104人力銀行上有兩個職缺需要開發FreeSWITCH：\n\n1. I92 通訊軟體工程師（8seot）：此職缺需要開發與維護 FreeSWITCH 核心功能模組，並參與 PBX 系統規劃設計與自訂模組開發。\n2. I90 通訊系統TPM（8sep4）：此職缺需要帶領 FreeSWITCH PBX 系統開發專案的規劃、執行與交付，並制定專案時程與資源分配。\n\n這兩個職缺都需要具備 FreeSWITCH 開發或配置經驗，因此如果你有相關經驗，可以考慮申請這些職缺。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I92 通訊軟體工程師（8seot）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I90 通訊系統TPM（8sep4）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I113 (Sr.)軟體工程師, 全端開發（8tphn）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > 職缺總覽"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g010",
+   "set": "questions_heldout",
+   "question": "台灣大哥大員工旅遊每人補貼多少？",
+   "company": "台灣大哥大",
+   "answerable": false,
+   "top_score": 0.3411530554294586,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "台灣大哥大",
+   "cross": false,
+   "answer": "根據所提供的資訊，台灣大哥大的員工旅遊每人補貼金額並未明確說明。因此，我無法根據這些資料回答這個問題。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "基本資料 > 官網呈現的事業組成與徵才入口"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > HIPO疾行軍招募計畫-資訊類（7m38q）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I104 Android App開發工程師（775u7）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > 新鮮人徵才計畫-資訊類（7lmd9）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g011",
+   "set": "questions_heldout",
+   "question": "台灣大哥大員工生小孩能領多少補助？",
+   "company": "台灣大哥大",
+   "answerable": false,
+   "top_score": 0.37147659063339233,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "台灣大哥大",
+   "cross": false,
+   "answer": "[1] 台灣大哥大官網提供公司福利資訊，但資料中沒有提到員工生小孩的補助。\n[2] 台灣大哥大在招募資訊中，也沒有提到員工生小孩的補助。\n[3] 台灣大哥大在招募資訊中，也沒有提到員工生小孩的補助。\n[4] 台灣大哥大在招募資訊中，也沒有提到員工生小孩的補助。\n[5] 台灣大哥大在招募資訊中，也沒有提到員工生小孩的補助。\n由於資料中沒有提到員工生小孩的補助，因此無法回答這個問題。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "基本資料 > 官網呈現的事業組成與徵才入口"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > HIPO疾行軍招募計畫-資訊類（7m38q）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > D467 用戶行為分析人員（6k2q4）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I104 Android App開發工程師（775u7）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g012",
+   "set": "questions_heldout",
+   "question": "聯合報新聞部前端開發工程師月薪開多少？",
+   "company": "聯合報",
+   "answerable": true,
+   "top_score": 0.5942213535308838,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "聯合報",
+   "cross": false,
+   "answer": "[1] 聯合報新聞部前端開發工程師月薪 35,000~50,000 元。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【新聞部數據中心】前端開發工程師（6i2tp）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【行動發展部】Android行動軟體開發工程師（8eulh）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 數據系統開發工程師（JAVA）（8v5ma）"
+    },
+    {
+     "company": "聯合報",
+     "title": "基本資料 > 2023 年聯合招募的職類與規模"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 數據應用工程師（8nf2t）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g013",
+   "set": "questions_heldout",
+   "question": "聯合報產品分析中心助理數據分析師要什麼學位？",
+   "company": "聯合報",
+   "answerable": true,
+   "top_score": 0.6356339454650879,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "聯合報",
+   "cross": false,
+   "answer": "根據 [1]，產品分析中心助理數據分析師的學歷要求為大學或碩士。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【數據發展部】助理數據分析師－產品分析中心（70mim）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【數據發展部】數據分析師（7vmmw）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【數據發展部】數據分析師 - 事業發展中心（7o52w）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 職稱清單"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g014",
+   "set": "questions_heldout",
+   "question": "聯合報演算法工程師每天去哪裡上班？",
+   "company": "聯合報",
+   "answerable": true,
+   "top_score": 0.5789586305618286,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "聯合報",
+   "cross": false,
+   "answer": "[1] 聯合報演算法工程師的工作地點為台北市信義區基隆路一段178號11樓。\n[2] 聯合報演算法工程師的工作地點為台北市信義區基隆路一段178號11樓。\n[3] 聯合報前端開發工程師的工作地點為新北市汐止區大同路一段369號。\n[4] 聯合報Android行動軟體開發工程師的工作地點為新北市汐止區大同路一段369號。\n[5] 聯合報在104上目前收錄的軟體、AI、資料相關職缺，完整職稱共13筆，其中演算法工程師的工作地點為台北市信義區基隆路一段178號11樓。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【數據發展部】演算法工程師（4u5lb）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【新聞部數據中心】前端開發工程師（6i2tp）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【行動發展部】Android行動軟體開發工程師（8eulh）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 職稱清單"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g015",
+   "set": "questions_heldout",
+   "question": "聯合報哪年開始賣數位訂閱？",
+   "company": "聯合報",
+   "answerable": true,
+   "top_score": 0.5451592803001404,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "聯合報",
+   "cross": false,
+   "answer": "[2] 聯合報系在 2020 年推出數位訂閱。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "聯合報",
+     "title": "2. 業務與財務"
+    },
+    {
+     "company": "聯合報",
+     "title": "業務與財務 > 數位訂閱與歷年全球獎項"
+    },
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.4 集團（公司自述）"
+    },
+    {
+     "company": "聯合報",
+     "title": "基本資料 > 聯合報系沿革與事業版圖"
+    },
+    {
+     "company": "聯合報",
+     "title": "基本資料 > 官網公布的數位規模數字"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g016",
+   "set": "questions_heldout",
+   "question": "聯合報登記的資本金有多少？",
+   "company": "聯合報",
+   "answerable": true,
+   "top_score": 0.6366145014762878,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "聯合報",
+   "cross": false,
+   "answer": "聯合報登記的資本金為 30.9 億元（已發行 309,000,000 股，面額 10 元）。[1]",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.2 聯合報股份有限公司"
+    },
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.3 聯合線上股份有限公司"
+    },
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.4 集團（公司自述）"
+    },
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.1 法人關係（重點）"
+    },
+    {
+     "company": "聯合報",
+     "title": "2. 業務與財務"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g017",
+   "set": "questions_heldout",
+   "question": "聯合報自動抓錯字的新聞平台是哪家公司做的？",
+   "company": "聯合報",
+   "answerable": true,
+   "top_score": 0.5054888129234314,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "聯合報",
+   "cross": false,
+   "answer": "[1] 聯合報自動抓錯字的新聞平台是由聯經數位推出的 Streamlined Newsroom 平台。\n[5] 聯合報系在 2008 年成立數據部門，推動數據驅動文化。Google Cloud 案例中，數據部門 Data General Manager Anson Mok 說明，公司用 BigQuery 產生的洞察來製作更吸引人的新聞內容、驅動線上推薦引擎，並提升營運效率。udn.com 目前有 10% 至 15% 的新聞內容依使用者偏好資料製作，平均轉換率為其他內容的 2 倍。他也提到，公司雖有自己的資料專家，仍選擇與外部團隊合作，以找出盲點。案例並指出，聯合報系計畫在 2024 年推出數位閱讀平台，用資料分析提供個人化服務，與 Merkle 探索更多機器學習應用，並使用 Google Cloud 的生成式 AI 技術提升營運效率。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "聯合報",
+     "title": "技術堆疊 > Streamlined Newsroom 平台"
+    },
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.1 法人關係（重點）"
+    },
+    {
+     "company": "聯合報",
+     "title": "2. 業務與財務"
+    },
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.2 聯合報股份有限公司"
+    },
+    {
+     "company": "聯合報",
+     "title": "業務與財務 > 以數據製作內容與個人化推薦"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g018",
+   "set": "questions_heldout",
+   "question": "聯合報今年七月起引進哪家美國報紙的內容？",
+   "company": "聯合報",
+   "answerable": true,
+   "top_score": 0.507330060005188,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "聯合報",
+   "cross": false,
+   "answer": "[1] 聯合報今年七月起引進紐約時報的國際內容。\n[2] 無法根據所提供的資訊判斷聯合報的財務好壞。\n[3] 聯合報系官網列出的大事紀如下：1951 年聯合報創刊；1967 年經濟日報創刊；1976 年世界日報在北美發行；1986 年世界日報在泰國營運；1999 年聯合新聞網（udn.com）上線；2001 年聯合知識庫上線；2016 年成立 udnFunLife；2020 年推出數位訂閱；2021 年成立永續辦公室。\n[4] 聯合報系中文官網稱，集團定位為「內容加科技」，使命是「努力讓台灣更好」，價值為正派、公義、品質、創新。官網公布數位指標包括：聯合新聞網每月不重複訪客逾 1,600 萬人，全站每月流量逾 3.8 億，會員總數逾 862 萬，各粉絲團追蹤者合計逾 680 萬，記者寫下的報導字數逾 80 億字。\n[5] 聯合報創刊於 1951 年 9 月 16 日。官網稱 16 million 月不重複訪客、860 萬會員、680 萬粉絲專頁追蹤。數字是自述，未驗證。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "聯合報",
+     "title": "近一年新聞 > 2026-07 聯合報數位版提供紐約時報國際內容"
+    },
+    {
+     "company": "聯合報",
+     "title": "2. 業務與財務"
+    },
+    {
+     "company": "聯合報",
+     "title": "基本資料 > 聯合報系沿革與事業版圖"
+    },
+    {
+     "company": "聯合報",
+     "title": "基本資料 > 官網公布的數位規模數字"
+    },
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.4 集團（公司自述）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g019",
+   "set": "questions_heldout",
+   "question": "聯合報哪些職位的辦公室在信義區？",
+   "company": "聯合報",
+   "answerable": true,
+   "top_score": 0.45245710015296936,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "聯合報",
+   "cross": false,
+   "answer": "[1] 聯合報在 2023 年的招募資料中，列出了數據發展部的演算法工程師、資料科學資深經理、數據分析師等職位，這些職位的地點全在新北市汐止區。\n[2] 聯合報股份有限公司的地址是新北市汐止區大同路一段 369 號。\n[3] 聯合報在 2026 年 11 月的職缺中，新增了戰略部的數據優化分析師（廣告投放）職位，地點未明確說明。\n[4] 聯合報在 2026 年 11 月的職缺中，列出了數據優化分析師（廣告投放）的職位，地點未明確說明。\n[5] 聯合報在 2026 年 11 月的職缺中，列出了數據優化分析師（廣告投放）的職位，地點未明確說明。\n根據所提供的資訊，聯合報在信義區的職缺資訊並不明確。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "聯合報",
+     "title": "基本資料 > 2023 年聯合招募的職類與規模"
+    },
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.1 法人關係（重點）"
+    },
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.2 聯合報股份有限公司"
+    },
+    {
+     "company": "聯合報",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 職缺總覽"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g020",
+   "set": "questions_heldout",
+   "question": "聯合報哪些職位讓沒工作經驗的人也能投？",
+   "company": "聯合報",
+   "answerable": true,
+   "top_score": 0.5463601350784302,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "聯合報",
+   "cross": false,
+   "answer": null,
+   "answer_status": "error",
+   "sources": [],
+   "date": "2026-12-22",
+   "run": 1,
+   "error": "連線失敗：timed out"
+  },
+  {
+   "id": "g021",
+   "set": "questions_heldout",
+   "question": "聯合報每年員工出遊補助多少錢？",
+   "company": "聯合報",
+   "answerable": false,
+   "top_score": 0.40578600764274597,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "聯合報",
+   "cross": false,
+   "answer": "[1]\n資料中沒有提到聯合報每年員工出遊補助的金額。\n\n[2]\n資料中沒有提到聯合報每年員工出遊補助的金額。\n\n[3]\n資料中沒有提到聯合報每年員工出遊補助的金額。\n\n[4]\n資料中沒有提到聯合報每年員工出遊補助的金額。\n\n[5]\n資料中沒有提到聯合報每年員工出遊補助的金額。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.2 聯合報股份有限公司"
+    },
+    {
+     "company": "聯合報",
+     "title": "基本資料 > 2023 年聯合招募的職類與規模"
+    },
+    {
+     "company": "聯合報",
+     "title": "2. 業務與財務"
+    },
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.1 法人關係（重點）"
+    },
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.4 集團（公司自述）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g022",
+   "set": "questions_heldout",
+   "question": "聯合報有補貼員工寵物的醫療費嗎？",
+   "company": "聯合報",
+   "answerable": false,
+   "top_score": 0.39529484510421753,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "聯合報",
+   "cross": false,
+   "answer": "[1]\n資料中沒有提到聯合報有補貼員工寵物的醫療費。\n\n[2]\n資料中沒有提到聯合報有補貼員工寵物的醫療費。\n\n[3]\n資料中沒有提到聯合報有補貼員工寵物的醫療費。\n\n[4]\n資料中沒有提到聯合報有補貼員工寵物的醫療費。\n\n[5]\n資料中沒有提到聯合報有補貼員工寵物的醫療費。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "聯合報",
+     "title": "基本資料 > 2023 年聯合招募的職類與規模"
+    },
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.2 聯合報股份有限公司"
+    },
+    {
+     "company": "聯合報",
+     "title": "2. 業務與財務"
+    },
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.1 法人關係（重點）"
+    },
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.4 集團（公司自述）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g023",
+   "set": "questions_heldout",
+   "question": "叡揚資訊的 API 治理系統工程師月薪開多少？",
+   "company": "叡揚資訊",
+   "answerable": true,
+   "top_score": 0.6593570709228516,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "叡揚資訊",
+   "cross": false,
+   "answer": "[1] 系統工程師_API治理（26050401）的月薪為 36,000~45,000 元。\n[2] 系統工程師（25080401）的薪資為「待遇面議（經常性薪資達 4 萬元或以上）」。\n[3] 系統工程師（25040802）的薪資為「待遇面議（經常性薪資達 4 萬元或以上）」。\n[4] 系統分析師（24030101）的薪資為「待遇面議（經常性薪資達 4 萬元或以上）」。\n[5] .NET 產品開發工程師（24052801）的月薪為 38,000~69,000 元。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 系統工程師_API治理(26050401)（915rx）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 系統工程師(25080401)（8skso）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 系統工程師(25040802)（8ohp9）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 系統分析師(24030101)（897dg）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > .NET 產品開發工程師(24052801)（8cgii）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g024",
+   "set": "questions_heldout",
+   "question": "叡揚資訊的資安顧問至少要拿到什麼學位？",
+   "company": "叡揚資訊",
+   "answerable": true,
+   "top_score": 0.5716171264648438,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "叡揚資訊",
+   "cross": false,
+   "answer": "[1] 叡揚資訊的資安顧問職位，要求具備碩士（資訊工程、資訊管理相關）學歷。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 資安顧問(20042301A)（6xhv2）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > [校園專區-台北]資安工程師（89cyj）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > [校園專區-台北]資安軟體導入助理工程師（89cyk）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 雲端資安工程師(24050601)（8bkvw）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g025",
+   "set": "questions_heldout",
+   "question": "叡揚資訊的高雄研發據點在哪一區？",
+   "company": "叡揚資訊",
+   "answerable": true,
+   "top_score": 0.5154464244842529,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "叡揚資訊",
+   "cross": false,
+   "answer": "[1]\n叡揚資訊的高雄研發據點位於高雄市前鎮區。\n\n[2]\n叡揚資訊的高雄研發據點位於高雄市前鎮區。\n\n[3]\n叡揚資訊的高雄研發據點位於高雄市前鎮區。\n\n[4]\n叡揚資訊的高雄研發據點位於高雄市前鎮區。\n\n[5]\n叡揚資訊的高雄研發據點位於高雄市前鎮區。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "叡揚資訊",
+     "title": "1. 基本資料"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > [校園專區-台北]程式設計師（895i5）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > [校園專區-台北].NET程式設計師（89fmu）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > [校園專區]程式分析師（89sxv）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g026",
+   "set": "questions_heldout",
+   "question": "叡揚資訊的 Radar 是幫企業管哪一塊？",
+   "company": "叡揚資訊",
+   "answerable": true,
+   "top_score": 0.5185896158218384,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "叡揚資訊",
+   "cross": false,
+   "answer": "根據所提供的資訊，叡揚資訊的 Radar 睿達人力資源管理是幫企業管理人力資源的。這包括但不限於：招募、績效管理、薪資管理、培訓與發展、員工關係等。\n此外，叡揚資訊的 C.ai 對話服務平台（2026 年報導稱 C.ai 3.0 為 Agentic Portal）也協助企業進行人力資源管理，例如：自動化人力資源流程、提供員工自助服務、協助管理者做出決策等。\n請注意，這些資訊是根據所提供的段落所整理，不代表公司官方聲明。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "叡揚資訊",
+     "title": "業務與財務 > 官網列出的產品與服務"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "2. 業務與財務 > 產品【自述】https://www.gss.com.tw"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "3. 報名部門在做什麼"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "2. 業務與財務 > 主要客戶"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "基本資料 > 叡揚資訊的定位與據點"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g027",
+   "set": "questions_heldout",
+   "question": "叡揚資訊2025年研發花費占收入百分之多少？",
+   "company": "叡揚資訊",
+   "answerable": true,
+   "top_score": 0.6119898557662964,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "叡揚資訊",
+   "cross": false,
+   "answer": "[1]\n叡揚資訊2025年研發費用占營收11.04%。\n\n[2]\n查無。\n\n[3]\n叡揚資訊2025年研發費用占營收11.04%。\n\n[4]\n叡揚資訊2025年研發費用占營收11.04%。\n\n[5]\n叡揚資訊2025年研發費用占營收11.04%。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "叡揚資訊",
+     "title": "業務與財務 > 2025 年財務結果"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "業務與財務 > 客戶產業與收入結構"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "基本資料 > 成立與研發投入"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "2. 業務與財務 > 近年營收"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g028",
+   "set": "questions_heldout",
+   "question": "叡揚資訊2026年五月活動誰談多代理協作？",
+   "company": "叡揚資訊",
+   "answerable": true,
+   "top_score": 0.4936486482620239,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "叡揚資訊",
+   "cross": false,
+   "answer": "[1] 段提到，在 2026 年 5 月 13 日的 GSS Solutions Day 上，叡揚內部講者包括前瞻技術研究所經理王麒詳，他談了多 Agent 協作的「Team Agent」概念。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "叡揚資訊",
+     "title": "近一年新聞 > 2026-05 GSS Solutions Day"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "8. 近一年新聞"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "基本資料 > 成立與研發投入"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "技術堆疊 > Agentic AI、MCP 與 InsAI（2025-11 AI Solution Day）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "1. 基本資料"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g029",
+   "set": "questions_heldout",
+   "question": "叡揚資訊的 BizForm 要接哪種代理協定？",
+   "company": "叡揚資訊",
+   "answerable": true,
+   "top_score": 0.3785616159439087,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "叡揚資訊",
+   "cross": false,
+   "answer": "BizForm 預計 2026 年第一季支援 MCP 伺服器，並可串接 Zapier、n8n、Make.com。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "叡揚資訊",
+     "title": "2. 業務與財務 > 主要客戶"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "2. 業務與財務 > 產品【自述】https://www.gss.com.tw"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "1. 基本資料"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "技術堆疊 > Agentic AI、MCP 與 InsAI（2025-11 AI Solution Day）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g030",
+   "set": "questions_heldout",
+   "question": "叡揚資訊有哪些按小時計酬的職缺？",
+   "company": "叡揚資訊",
+   "answerable": true,
+   "top_score": 0.4746612310409546,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "叡揚資訊",
+   "cross": false,
+   "answer": "[1] 叡揚資訊 / 目前開放職缺 > 實習生-助理程式設計師（26110401）（89fmq）\n[2] 叡揚資訊 / 目前開放職缺 > 程式設計師（21020801B）（731o7）\n[3] 叡揚資訊 / 4. 職缺\n[4] 叡揚資訊 / 目前開放職缺 > 系統分析師（24030101）（897dg）\n[5] 叡揚資訊 / 目前開放職缺 > 系統工程師（24100701）（8iig9）\n\n根據提供的資訊，叡揚資訊目前並沒有按小時計酬的職缺。以下是各職缺的薪資資訊：\n\n[1] 實習生-助理程式設計師（26110401）（89fmq）：\n- 薪資：面議\n- 經歷：不拘\n- 學歷：大學以上（資訊管理、資訊工程、數學及電算機科學相關）\n\n[2] 程式設計師（21020801B）（731o7）：\n- 薪資：月薪 32,000~50,000 元\n- 經歷：不拘\n- 學歷：大學以上（資訊管理、資訊工程、數學及電算機科學相關）\n\n[3] 系統分析師（24030101）（897dg）：\n- 薪資：待遇面議（經常性薪資達 4 萬元或以上）\n- 經歷：5 年以上\n- 學歷：大學以上\n\n[4] 系統工程師（24100701）（8iig9）：\n- 薪資：待遇面議（經常性薪資達 4 萬元或以上）\n- 經歷：不拘\n- 學歷：大學以上（資訊管理、資訊工程相關）\n\n由於這些職缺的薪資資訊，並沒有提到按小時計酬，因此無法確定叡揚資訊是否有按小時計酬的職缺。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 程式設計師(21020801B)（731o7）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 系統分析師(24030101)（897dg）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 系統工程師(24100701)（8iig9）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g031",
+   "set": "questions_heldout",
+   "question": "叡揚資訊哪些職缺月薪下限剛好三萬八？",
+   "company": "叡揚資訊",
+   "answerable": true,
+   "top_score": 0.5267130136489868,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "叡揚資訊",
+   "cross": false,
+   "answer": "[1] 程式設計師（20090801A）\n[2] .NET 產品開發工程師（24052801）\n[3] 系統工程師（24100701）\n[4] 校園專區-台北.NET程式設計師（89fmu）",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 程式設計師(21020801B)（731o7）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > .NET 產品開發工程師(24052801)（8cgii）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 程式設計師(20090801A)（71s0m）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > [校園專區-台北].NET程式設計師（89fmu）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 系統工程師(24100701)（8iig9）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g032",
+   "set": "questions_heldout",
+   "question": "叡揚資訊的內推獎金要等多久才入帳？",
+   "company": "叡揚資訊",
+   "answerable": false,
+   "top_score": 0.3995457887649536,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "叡揚資訊",
+   "cross": false,
+   "answer": "[1] 查無。\n[2] 查無。\n[3] 查無。\n[4] 查無。\n[5] 查無。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "叡揚資訊",
+     "title": "2. 業務與財務 > 主要客戶"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "1. 基本資料"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "業務與財務 > 2025 年財務結果"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "基本資料 > 官方公開的培訓與福利"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g033",
+   "set": "questions_heldout",
+   "question": "叡揚資訊有沒有提供托育補助？",
+   "company": "叡揚資訊",
+   "answerable": false,
+   "top_score": 0.444783478975296,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "叡揚資訊",
+   "cross": false,
+   "answer": "[3] 段落中，公司福利包括生日假、國內外員旅補助、新人與年度健康檢查，以及家庭日、社團、軟體工程師節等活動。但公司沒有直接列出托育補助。因此，根據目前提供的資訊，無法確定叡揚資訊是否有提供托育補助。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "叡揚資訊",
+     "title": "1. 基本資料"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "2. 業務與財務 > 主要客戶"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "基本資料 > 官方公開的培訓與福利"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 職稱清單"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g034",
+   "set": "questions_heldout",
+   "question": "神通資訊資料庫工程師月薪從多少起？",
+   "company": "神通資訊",
+   "answerable": true,
+   "top_score": 0.5666084289550781,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "神通資訊",
+   "cross": false,
+   "answer": "[1]\n神通資訊資料庫工程師月薪從 46,000 元起。\n\n[2]\n神通資訊系統工程師月薪面議，經常性薪資達 4 萬元以上。\n\n[3]\n神通資訊駐點工程師月薪從 45,000 元起。\n\n[4]\n神通資訊高級工程師月薪從 42,000 元起。\n\n[5]\n神通資訊工程師月薪從 38,000 元起。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > C016CCE_資料庫工程師（104 職缺代碼 8xvez）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 【集團代招】Q010Q41_系統工程師（104 職缺代碼 8xz3l）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > C037CCE_駐點工程師（104 職缺代碼 90qjq）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > P011PG4_高級工程師（104 職缺代碼 932en）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > P001PG2_工程師（104 職缺代碼 8xveo）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g035",
+   "set": "questions_heldout",
+   "question": "神通資訊的 DevOps 工程師最低要什麼學位？",
+   "company": "神通資訊",
+   "answerable": true,
+   "top_score": 0.557919979095459,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "神通資訊",
+   "cross": false,
+   "answer": "根據提供的資訊，神通資訊DevOps工程師的最低學歷要求是高中、專科、大學或碩士（資訊工程、資訊管理、其他工程相關）。因此，DevOps工程師的最低學位是高中。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60186Y2_DevOps 工程師（104 職缺代碼 895j8）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > P001PG2_工程師（104 職缺代碼 8xveo）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > C033CF1_JAVA工程師（104 職缺代碼 8zu67）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > C003CDG_軟體工程師（104 職缺代碼 8xp1s）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g036",
+   "set": "questions_heldout",
+   "question": "神通資訊七月展出的伺服器用哪款處理器？",
+   "company": "神通資訊",
+   "answerable": true,
+   "top_score": 0.5519013404846191,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "神通資訊",
+   "cross": false,
+   "answer": "[1]\n2026 年 7 月 30 日的報導提到神通在 AI WAVE 展 AMD 專區展出的伺服器版本，底層伺服器是神雲 MiTAC TN85-B8261 2U 機型，搭配 AMD EPYC 9004／9005 系列處理器與 AMD Instinct MI350P PCIe 5.0 顯示卡。\n\n[2]\n第三方報導提到，Agent Builder 硬體為 AMD Ryzen AI Max+ 395、Radeon AI PRO R9700；伺服器版為神雲 TN85-B8261 搭 EPYC 與 Instinct MI350P。\n\n[3]\n2026 年 4 月 23 日，神通在台北大直舉辦「AI 私有時代：打造企業自己的 AI Agent」發表會，與 AMD 及撼訊科技共同發表 MiTAC Agent Builder 企業 AI 一體機。硬體採 AMD 平台，包括 Ryzen AI Max+ 395 與 Radeon AI PRO R9700。\n\n[4]\n第三方報導提到，MiTAC Agent Builder：2026-04-23 與 AMD、撼訊科技共同發表。零程式碼建 Agent、決策可稽核。硬體為 AMD Ryzen AI Max+ 395 與 Radeon AI PRO R9700。\n\n[5]\n第三方報導提到，MiTAC Agent Builder：2026-04-23 與 AMD、撼訊科技共同發表。零程式碼建 Agent、決策可稽核。硬體為 AMD Ryzen AI Max+ 395 與 Radeon AI PRO R9700。\n\n根據這些段落，神通資訊在 2026 年 7 月展出的伺服器版本，底層伺服器是神雲 MiTAC TN85-B8261 2U 機型，搭配 AMD EPYC 9004／9005 系列處理器與 AMD Instinct MI350P PCIe 5.0 顯示卡。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "神通資訊",
+     "title": "技術堆疊 > 2026-07 AI WAVE 展出的伺服器版本"
+    },
+    {
+     "company": "神通資訊",
+     "title": "6. 技術堆疊"
+    },
+    {
+     "company": "神通資訊",
+     "title": "技術堆疊 > Agent Builder 企業 AI 一體機的軟硬體"
+    },
+    {
+     "company": "神通資訊",
+     "title": "3. 業務與財務 > 產品與業務"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g037",
+   "set": "questions_heldout",
+   "question": "神通資訊讓旅客自助過關的系統叫什麼？",
+   "company": "神通資訊",
+   "answerable": true,
+   "top_score": 0.4721166491508484,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "神通資訊",
+   "cross": false,
+   "answer": "[1]\n官網列出的智慧交通產品有 AFCS 自動收費系統、CMFT 多功能通訊整合平台、ATP 列車自動保護系統、計軸器系統、Mi-Kiosk 智慧售票機，以及公車驗票、輕軌收費、供電與通訊系統。這些產品顯示神通資訊長期承接公共交通與政府類系統建置。\n\n[2]\n官網列出的智慧政府產品有 E-Gate 自動通關系統、智慧路燈與 AI 違規偵測系統。這些產品顯示神通資訊長期承接公共交通與政府類系統建置。\n\n[3]\n官網列出的智慧安防產品有 MiCMS 中央監控系統、路口監視錄影系統與 MiUAV 旋翼型無人飛行載具。這些產品顯示神通資訊長期承接公共交通與政府類系統建置。\n\n[4]\n官網列出的智慧服務產品有 MiSBot.ai 智慧櫃台與生成式 AI 智能對練服務。這些產品顯示神通資訊長期承接公共交通與政府類系統建置。\n\n[5]\n根據公開資料，神通資訊沒有「新興應用部」。但推測該部門可能負責將 AI 產品（如 Agent Builder、MiEcoMatrix）做成行業應用或 PoC，進行無人機、AIoT、地端 AI 這類新技術試點。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "神通資訊",
+     "title": "業務與財務 > 智慧交通與智慧政府產品"
+    },
+    {
+     "company": "神通資訊",
+     "title": "3. 業務與財務 > 產品與業務"
+    },
+    {
+     "company": "神通資訊",
+     "title": "基本資料 > 神通資訊的沿革與規模"
+    },
+    {
+     "company": "神通資訊",
+     "title": "業務與財務 > 智慧製造、企業、金融與服務產品"
+    },
+    {
+     "company": "神通資訊",
+     "title": "4. 報名部門：新興應用部"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g038",
+   "set": "questions_heldout",
+   "question": "神通資訊的護理行動車在哪家醫院啟用？",
+   "company": "神通資訊",
+   "answerable": true,
+   "top_score": 0.35537582635879517,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "神通資訊",
+   "cross": false,
+   "answer": "[1]\nMiEcoMatrix 智慧能源管理系統在 2026 年 6 月 16 日於衛福部樂生醫院啟用 MiCart 智能護理行動車。\n\n[2]\nMiEcoMatrix 智慧能源管理系統在 2026 年 6 月 16 日於衛福部樂生醫院啟用 MiCart 智能護理行動車。\n\n[3]\nMiEcoMatrix 智慧能源管理系統在 2026 年 6 月 16 日於衛福部樂生醫院啟用 MiCart 智能護理行動車。\n\n[4]\nMiEcoMatrix 智慧能源管理系統在 2026 年 6 月 16 日於衛福部樂生醫院啟用 MiCart 智能護理行動車。\n\n[5]\nMiEcoMatrix 智慧能源管理系統在 2026 年 6 月 16 日於衛福部樂生醫院啟用 MiCart 智能護理行動車。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "神通資訊",
+     "title": "技術堆疊 > MiEcoMatrix 與 MiEMS 微電網"
+    },
+    {
+     "company": "神通資訊",
+     "title": "近一年新聞 > 2026-01 至 2026-06 獎項與展出"
+    },
+    {
+     "company": "神通資訊",
+     "title": "業務與財務 > 神通 AI 數位學院與教育布局"
+    },
+    {
+     "company": "神通資訊",
+     "title": "基本資料 > 神通資訊的沿革與規模"
+    },
+    {
+     "company": "神通資訊",
+     "title": "4. 報名部門：新興應用部"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g039",
+   "set": "questions_heldout",
+   "question": "神通資訊員工裡做技術的大概占幾成？",
+   "company": "神通資訊",
+   "answerable": true,
+   "top_score": 0.500308096408844,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "神通資訊",
+   "cross": false,
+   "answer": "[1] 根據提供的資訊，無法確定神通資訊員工中從事技術工作的比例。資料中只提到公司使用的技術和職缺，但沒有提供員工總數或從事技術工作的員工數量。因此，無法計算出技術員工的比例。\n\n[2] 根據提供的資訊，無法確定神通資訊員工中從事技術工作的比例。資料中只提到公司使用的技術和職缺，但沒有提供員工總數或從事技術工作的員工數量。因此，無法計算出技術員工的比例。\n\n[3] 根據提供的資訊，無法確定神通資訊員工中從事技術工作的比例。資料中只提到公司使用的技術和職缺，但沒有提供員工總數或從事技術工作的員工數量。因此，無法計算出技術員工的比例。\n\n[4] 根據提供的資訊，無法確定神通資訊員工中從事技術工作的比例。資料中只提到公司使用的技術和職缺，但沒有提供員工總數或從事技術工作的員工數量。因此，無法計算出技術員工的比例。\n\n[5] 根據提供的資訊，無法確定神通資訊員工中從事技術工作的比例。資料中只提到公司使用的技術和職缺，但沒有提供員工總數或從事技術工作的員工數量。因此，無法計算出技術員工的比例。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "神通資訊",
+     "title": "6. 技術堆疊"
+    },
+    {
+     "company": "神通資訊",
+     "title": "基本資料 > 官方公開的招募與培訓"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > C003CDG_軟體工程師（104 職缺代碼 8xp1s）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "4. 報名部門：新興應用部"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g040",
+   "set": "questions_heldout",
+   "question": "神通資訊多久安排一次員工健康檢查？",
+   "company": "神通資訊",
+   "answerable": true,
+   "top_score": 0.31123071908950806,
+   "threshold_used": 0.335,
+   "search_status": "low",
+   "detected_company": "神通資訊",
+   "cross": false,
+   "answer": null,
+   "answer_status": "skipped_low",
+   "sources": [],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g041",
+   "set": "questions_heldout",
+   "question": "神通資訊有哪些專做網頁前端的職缺？",
+   "company": "神通資訊",
+   "answerable": true,
+   "top_score": 0.635819673538208,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "神通資訊",
+   "cross": false,
+   "answer": "根據所提供的資料，神通資訊在104人力銀行上目前有兩個專門從事網頁前端的職缺：\n\n1. 60056X0_前端工程師（Next.js／平台型系統）（104 職缺代碼 8y663）\n2. 60066X0_前端資深工程師（Next.js／平台型系統）（104 職缺代碼 8y66b）\n\n這兩個職缺都需要應徵者熟悉React、Vue、Angular或HTMX／Alpine.js其中之一，並具備JavaScript（ES6+）／TypeScript、HTML5、CSS3、RESTful API與HTTP、JSON格式處理與狀態管理、Git協作等技能。此外，應徵者還需要有Python／Django後端串接經驗，並具備前端架構與元件庫設計能力。\n\n此外，神通資訊在104人力銀行上還有另一個職缺是C011CH2_前端開發工程師（angular）（104 職缺代碼 8xzqc），這個職缺需要應徵者熟悉Angular，並具備HTML5、CSS3、JavaScript（ES6+）、RESTful API與HTTP、JSON格式處理與狀態管理、Git協作等技能。\n\n請注意，這些職缺的詳細資訊可能會隨時變動，建議應徵者在申請前再次確認。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 【集團代招】Q014Q61_工程師（前端，配合 Python／Django 後端）（104 職缺代碼 8xz51）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60056X0_前端工程師（Next.js／平台型系統）（104 職缺代碼 8y663）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60066X0_前端資深工程師（Next.js／平台型系統）（104 職缺代碼 8y66b）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 職稱清單"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g042",
+   "set": "questions_heldout",
+   "question": "神通資訊有哪些專門找軟體毛病的職缺？",
+   "company": "神通資訊",
+   "answerable": true,
+   "top_score": 0.5924527645111084,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "神通資訊",
+   "cross": false,
+   "answer": "根據提供的資訊，神通資訊目前有兩個專門找軟體毛病的職缺：\n1. K016KBH 測試工程師（銀行駐點）\n2. C034CF1 測試工程師\n這兩個職缺在神通資訊的職缺總覽中都有列出，且都明確提到「測試工程師」的職務名稱。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > C003CDG_軟體工程師（104 職缺代碼 8xp1s）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > K006KBF_軟體工程師（104 職缺代碼 8zble）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > K027KB0_軟體工程師（104 職缺代碼 92in9）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > P009PG1_系統分析師（月薪 38,000 以上版本）（104 職缺代碼 91pmr）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g043",
+   "set": "questions_heldout",
+   "question": "神通資訊的凍卵補助一年能申請多少？",
+   "company": "神通資訊",
+   "answerable": false,
+   "top_score": 0.3383513391017914,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "神通資訊",
+   "cross": false,
+   "answer": "[3]\n神通資訊提供員工福利，包括員工分紅、年度績效獎金、生日與三節禮券、家庭關懷補助、旅遊與活動補助、員工購車購屋購置筆電優惠貸款、健身房、兩年一次健檢與定期醫師駐診。\n但資料中沒有提到神通資訊是否有提供凍卵補助，以及一年能申請多少。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "神通資訊",
+     "title": "6. 技術堆疊"
+    },
+    {
+     "company": "神通資訊",
+     "title": "4. 報名部門：新興應用部"
+    },
+    {
+     "company": "神通資訊",
+     "title": "基本資料 > 官方公開的招募與培訓"
+    },
+    {
+     "company": "神通資訊",
+     "title": "5. 職缺"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > C037CCE_駐點工程師（104 職缺代碼 90qjq）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g044",
+   "set": "questions_heldout",
+   "question": "神通資訊的員工生小孩能領多少補助？",
+   "company": "神通資訊",
+   "answerable": false,
+   "top_score": 0.40412911772727966,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "神通資訊",
+   "cross": false,
+   "answer": "[1]\n神通資訊提供員工生育補助，但資料中沒有提到具體金額。\n\n[2]\n神通資訊提供員工生育補助，但資料中沒有提到具體金額。\n\n[3]\n神通資訊提供員工生育補助，但資料中沒有提到具體金額。\n\n[4]\n神通資訊提供員工生育補助，但資料中沒有提到具體金額。\n\n[5]\n神通資訊提供員工生育補助，但資料中沒有提到具體金額。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "神通資訊",
+     "title": "基本資料 > 官方公開的招募與培訓"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > C037CCE_駐點工程師（104 職缺代碼 90qjq）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > C003CDG_軟體工程師（104 職缺代碼 8xp1s）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "6. 技術堆疊"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 【集團代招】Q010Q41_系統工程師（104 職缺代碼 8xz3l）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g045",
+   "set": "questions_heldout",
+   "question": "藍新資訊的網路工程師一個月能領多少？",
+   "company": "藍新資訊",
+   "answerable": true,
+   "top_score": 0.5345941781997681,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "藍新資訊",
+   "cross": false,
+   "answer": "根據所提供的資訊，藍新資訊的網路工程師月薪範圍是 40,000~60,000 元。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 網路工程師（7ystn）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 專案工程師-網路（中正區；正職，非約聘人員）（9793u）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 系統工程師（69ejn）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 專案工程師-網路（大安區；正職，非約聘人員）（96vha）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g046",
+   "set": "questions_heldout",
+   "question": "藍新資訊的 AI 平台工程師最低要讀到哪？",
+   "company": "藍新資訊",
+   "answerable": true,
+   "top_score": 0.5957335233688354,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "藍新資訊",
+   "cross": false,
+   "answer": "根據 [1]，藍新資訊的 AI 平台工程師職位要求「學歷：大學（資訊工程相關、其他相關科系）」。因此，藍新資訊的 AI 平台工程師最低需要大學學歷，資訊工程相關或相關科系皆可。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > AI平台工程師（95xqc）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > AI前線部署工程師（8uol0）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 資訊助理工程師（中山區；正職，非約聘人員）（94ack）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g047",
+   "set": "questions_heldout",
+   "question": "藍新資訊在高雄的辦公室落在哪一區？",
+   "company": "藍新資訊",
+   "answerable": true,
+   "top_score": 0.6198616027832031,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "藍新資訊",
+   "cross": false,
+   "answer": "藍新資訊在高雄的辦公室位於鼓山區。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "藍新資訊",
+     "title": "基本資料 > 據點配置與工程團隊"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 專案工程師-MIS（楠梓科技園區；正職，非約聘）（97ftl）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "1. 基本資料"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 專案工程師-MIS（大安區；正職，非約聘人員）（8yyz5）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "1. 基本資料 > 母公司／集團（有矛盾，要小心）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g048",
+   "set": "questions_heldout",
+   "question": "藍新資訊的 UNIX 主機用哪個產品系列？",
+   "company": "藍新資訊",
+   "answerable": true,
+   "top_score": 0.5082996487617493,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "藍新資訊",
+   "cross": false,
+   "answer": null,
+   "answer_status": "error",
+   "sources": [],
+   "date": "2026-12-22",
+   "run": 1,
+   "error": "連線失敗：timed out"
+  },
+  {
+   "id": "g049",
+   "set": "questions_heldout",
+   "question": "藍新資訊把技術服務分成幾大類？",
+   "company": "藍新資訊",
+   "answerable": true,
+   "top_score": 0.4801321029663086,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "藍新資訊",
+   "cross": false,
+   "answer": "1. 解決方案：\n- 全方位資安防護\n- 基礎網路架構\n- AI 智慧應用\n- 混合雲基礎建設\n- 資產資料儲存與備份備援\n\n2. 專業服務：\n- IT 機房建置及維運\n- 系統維護整合建置\n- 雲端系統整合\n- 系統與資料庫管理維護\n- 儲存備份備援\n- 網路資訊安全建置與諮詢\n\n藍新資訊提供的資訊軟硬體產品整合規劃、顧問諮詢、導入、雲端建置與管理維運等服務。公司強項在於規劃與建置高階大型核心系統，如大型機房的伺服主機與 UNIX 伺服器，並以維運服務帶來穩定的現金流。\n\n根據公司自述，藍新資訊的主要工作包括資訊軟硬體產品的整合規劃與銷售、顧問諮詢、導入、雲端建置與管理維運。2024 年興櫃報導則描述，公司強項是規劃與建置高階大型核心系統，例如大型機房的伺服主機與 UNIX 伺服器，之後再以維運服務帶來穩定的現金流。\n\n藍新資訊的客戶超過 400 家，以政府、金融業與上市櫃企業為主，行業涵蓋生技醫療、光電、重電、流通與半導體。續約率約 9 成，2023 年至 2025 年的年複合成長率約 14.5%，三年平均合約存續率超過 90%，持續性收入占營收比重接近 4 成。\n\n藍新資訊的產品線包括全面資安、網路基礎架構、AI 應用、混合雲、儲存備份。代理品牌有 Cisco、HPE、Palo Alto、Fortinet、NetApp、Dell EMC、IBM、VMware、Veeam、F5。近期獎項有 HPE FY25 Best Partner、NetApp FY25 夥伴獎（2025-12）。\n\n藍新資訊的目標客戶包括政府、金融、大型企業，業務類型接近 ERP、MES、HIS、金融交易系統的底層平台。公司被推測為「賣硬體加維運」的系統整合商，軟體開發不是主體。\n\n藍新資訊在 104 目前收錄的軟體、AI、資料相關職缺，完整職稱共 12 筆，包括 AI 前線部署工程師、AI 平台工程師、資訊助理工程師、網路工程師、系統工程師、專案工程師等。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "藍新資訊",
+     "title": "業務與財務 > 解決方案與專業服務"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "5. 技術堆疊"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "業務與財務 > 客戶結構與持續性收入"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "2. 業務與財務 > 業務【公司自述】"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 職稱清單"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g050",
+   "set": "questions_heldout",
+   "question": "藍新資訊二〇二六年第三季每股賺多少？",
+   "company": "藍新資訊",
+   "answerable": true,
+   "top_score": 0.6334632635116577,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "藍新資訊",
+   "cross": false,
+   "answer": "藍新資訊二〇二六年第三季每股賺 1.56 元。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "藍新資訊",
+     "title": "業務與財務 > 2026 年營收走勢與獲利指標"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "業務與財務 > 年度營收與股利"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "近一年新聞 > 2026 年上櫃審議到掛牌"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "基本資料 > 設立與資本市場歷程"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "1. 基本資料 > 母公司／集團（有矛盾，要小心）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g051",
+   "set": "questions_heldout",
+   "question": "藍新資訊何時在官網加了給股東看的專區？",
+   "company": "藍新資訊",
+   "answerable": true,
+   "top_score": 0.5354219675064087,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "藍新資訊",
+   "cross": false,
+   "answer": "藍新資訊在 2025 年 10 月 28 日於官網新增投資人專區。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "藍新資訊",
+     "title": "1. 基本資料 > 母公司／集團（有矛盾，要小心）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "1. 基本資料"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "基本資料 > 設立與資本市場歷程"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "業務與財務 > 年度營收與股利"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "8. 近一年新聞"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g052",
+   "set": "questions_heldout",
+   "question": "藍新資訊有哪些 AI 工程師職缺？",
+   "company": "藍新資訊",
+   "answerable": true,
+   "top_score": 0.7433446645736694,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "藍新資訊",
+   "cross": false,
+   "answer": "根據所提供的資訊，藍新資訊目前有兩個 AI 工程師的職缺：\n1. AI前線部署工程師（8uol0）\n2. AI平台工程師（95xqc）\n這兩個職缺的詳細資訊如下：\n1. AI前線部署工程師（8uol0）\n- 需求人數：2 人\n- 無需出差外派\n- 上班時間：日班 0900-1800\n- 應徵人數：6~10 人\n- 工作內容：參與客戶訪談與工作坊，分析作業流程與資訊系統，盤點 AI 自動化場景，撰寫需求規格與建議書。設計 Agentic AI、RAG 與 Workflow 架構，規劃企業知識庫與 AI 助理，協助客戶導入與驗證。串接 ERP、CRM、HR、電子簽核，開發 REST API、Webhook、MCP Connector，建置資料同步與事件驅動架構。建置 CI/CD Pipeline，規劃 GitOps、IaC 與自動化部署。\n- 條件與技能：擅長工具 JavaScript、Python、PostgreSQL；技能 AI、系統整合分析。專業知識 GenAI、Agentic AI、RAG、MCP、REST API、Linux、Docker、Kubernetes。專業技能 Python、JavaScript/TypeScript、n8n、Elasticsearch、PostgreSQL。AI 相關證照尤佳（加分）。語文不拘。\n2. AI平台工程師（95xqc）\n- 需求人數：1~2 人\n- 無需出差外派\n- 上班時間：日班 0900-1800\n- 應徵人數：0~5 人\n- 工作內容：研究、開發並部署 Proxmox VE（PVE）虛擬化平台；研究 Kubernetes（K8s）容器平台，負責叢集建置與故障排除；為客戶評估並導入雲端原生技術。為客戶導入 AI 解決方案，涵蓋模型部署、平台建置與應用整合；用 Zabbix、Prometheus、Grafana 建置監控系統，維持穩定與可觀測性；追蹤新技術並提供建議。另為公司內部同仁開發 AI 應用程式。\n- 條件與技能：擅長工具 Linux、VM；技能 AI。專業知識 Linux、虛擬化技術、Kubernetes、Generative AI、RAG、Python。專業技能 VM／Container 平台部署與管理、RAG 工具開發。證照（加分）CKA、LPIC、RHCSA。語文不拘。\n請注意，這些資訊是根據所提供的段落內容，無法保證其準確性。建議參考藍新資訊的官方網站或聯絡公司以獲取最新資訊。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > AI前線部署工程師（8uol0）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > AI平台工程師（95xqc）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "4. 職缺"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g053",
+   "set": "questions_heldout",
+   "question": "藍新資訊在大安區有哪些駐點工程師缺？",
+   "company": "藍新資訊",
+   "answerable": true,
+   "top_score": 0.5754736661911011,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "藍新資訊",
+   "cross": false,
+   "answer": "根據所提供的資訊，藍新資訊在大安區有兩項駐點工程師職缺：\n1. 專案工程師-MIS（大安區；正職，非約聘人員）（8yyz5）\n2. 專案工程師-網路（大安區；正職，非約聘人員）（96vha）\n這兩項職缺的工作內容、條件與技能、薪資、工作地點、工作時間、休假制度、需求人數、應徵人數等資訊，都可以在提供的段落中找到。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 專案工程師-MIS（大安區；正職，非約聘人員）（8yyz5）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 專案工程師-網路（大安區；正職，非約聘人員）（96vha）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > AI前線部署工程師（8uol0）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 專案工程師-MIS（楠梓科技園區；正職，非約聘）（97ftl）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g054",
+   "set": "questions_heldout",
+   "question": "藍新資訊照顧失能家人有照護津貼嗎？",
+   "company": "藍新資訊",
+   "answerable": false,
+   "top_score": 0.3033471405506134,
+   "threshold_used": 0.335,
+   "search_status": "low",
+   "detected_company": "藍新資訊",
+   "cross": false,
+   "answer": null,
+   "answer_status": "skipped_low",
+   "sources": [],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g055",
+   "set": "questions_heldout",
+   "question": "藍新資訊辦員工出遊會補貼多少錢？",
+   "company": "藍新資訊",
+   "answerable": false,
+   "top_score": 0.381658673286438,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "藍新資訊",
+   "cross": false,
+   "answer": null,
+   "answer_status": "error",
+   "sources": [],
+   "date": "2026-12-22",
+   "run": 1,
+   "error": "整理失敗：答案引用了不存在的段落編號（[6]、[7]、[8]、[9]、[10]、[11]、[12]、[13]、[14]、[15]、[16]、[17]、[18]、[19]、[20]、[21]、[22]、[23]、[24]、[25]、[26]、[27]、[28]、[29]、[30]、[31]、[32]、[33]、[34]、[35]、[36]、[37]、[38]、[39]、[40]、[41]、[42]、[43]、[44]、[45]、[46]、[47]、[48]、[49]、[50]、[51]、[52]、[53]、[54]、[55]、[56]、[57]、[58]、[59]、[60]、[61]、[62]、[63]、[64]、[65]、[66]、[67]、[68]、[69]、[70]、[71]、[72]、[73]、[74]、[75]、[76]、[77]、[78]、[79]、[80]、[81]、[82]、[83]、[84]、[85]、[86]、[87]、[88]、[89]、[90]、[91]、[92]、[93]、[94]、[95]、[96]、[97]、[98]、[99]、[100]、[101]、[102]、[103]、[104]、[105]、[106]、[107]、[108]、[109]、[110]、[111]、[112]、[113]、[114]、[115]、[116]、[117]、[118]、[119]、[120]、[121]、[122]、[123]、[124]、[125]、[126]、[127]、[128]、[129]、[130]、[131]、[132]、[133]、[134]、[135]、[136]、[137]、[138]、[139]、[140]、[141]、[142]、[143]、[144]、[145]、[146]、[147]、[148]、[149]、[150]、[151]、[152]、[153]、[154]、[155]、[156]、[157]、[158]、[159]、[160]、[161]、[162]、[163]、[164]、[165]、[166]、[167]、[168]、[169]、[170]、[171]、[172]、[173]、[174]、[175]），已擋下。原文在下面，不受影響。"
+  },
+  {
+   "id": "g056",
+   "set": "questions_heldout",
+   "question": "凱基證券軟體開發工程師薪水底線多少？",
+   "company": "凱基證券",
+   "answerable": true,
+   "top_score": 0.585688054561615,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "凱基證券",
+   "cross": false,
+   "answer": "[1]\n公司：凱基證券股份有限公司　地點：台北市中正區忠孝西路　薪資：待遇面議（經常性薪資達 4 萬元或以上）\n\n[2]\n公司：凱基證券股份有限公司　地點：台北市中正區忠孝西路　薪資：待遇面議（經常性薪資達 4 萬元或以上）\n\n[3]\n公司：凱基證券股份有限公司　地點：台北市中正區忠孝西路　薪資：待遇面議（經常性薪資達 4 萬元或以上）\n\n[4]\n公司：凱基證券股份有限公司　地點：台北市中正區忠孝西路　薪資：待遇面議（經常性薪資達 4 萬元或以上）\n\n[5]\n公司：凱基證券股份有限公司　地點：台北市中正區忠孝西路　薪資：待遇面議（經常性薪資達 4 萬元或以上）\n\n根據所提供的資訊，凱基證券的軟體開發工程師的薪資底線為經常性薪資達 4 萬元或以上。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】軟體開發工程師（8sf0e）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】Linux C++開發工程師（80kjb）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】系統設計工程師SD（979cl）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】Python系統程式設計師（7f0ui）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g057",
+   "set": "questions_heldout",
+   "question": "凱基證券Python系統程式設計師最低要什麼學位？",
+   "company": "凱基證券",
+   "answerable": true,
+   "top_score": 0.6056743264198303,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "凱基證券",
+   "cross": false,
+   "answer": "[1]\n凱基證券 Python 系統程式設計師的最低學歷為大學或碩士。\n\n[2]\n凱基證券 系統設計工程師的最低學歷為大學或碩士。\n\n[3]\n凱基證券 軟體、AI、資料相關職缺的最低學歷為大學或碩士。\n\n[4]\n凱基證券 C++ 交易系統程式設計師的最低學歷為大學或碩士。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】Python系統程式設計師（7f0ui）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】系統設計工程師SD（979cl）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "4. 職缺（AI／Python／後端／資料）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】C++ 交易系統程式設計師（857c8）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g058",
+   "set": "questions_heldout",
+   "question": "凱基證券資深系統分析師在哪上班？",
+   "company": "凱基證券",
+   "answerable": true,
+   "top_score": 0.5910924077033997,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "凱基證券",
+   "cross": false,
+   "answer": "凱基證券資深系統分析師在凱基證券股份有限公司工作，地點位於臺北市中山區明水路 700 號。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】資深系統分析師（94cyw）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】系統設計工程師SD（979cl）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【量化策略部】量化策略研究員（8ugm5）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】Python系統程式設計師（7f0ui）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g059",
+   "set": "questions_heldout",
+   "question": "凱基證券新核心靠哪套容器平台運作？",
+   "company": "凱基證券",
+   "answerable": true,
+   "top_score": 0.5070092678070068,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "凱基證券",
+   "cross": false,
+   "answer": "[1]\n凱基證券的新核心系統採用模組化平台，以 Kubernetes 支援微服務與 DevOps，並採 Cloud Ready 設計。\n\n[2]\n凱基證券的現行系統使用 Windows 與 Linux，並有 2 個 APP、4 種開發語言與 5 種資料庫。新核心系統方向為模組化平台，使用 Kubernetes、微服務、DevOps，並採 Cloud Ready 設計。\n\n[3]\n凱基證券已建 AI 資料平台與資料中台，數據已結構化。AI 團隊改由資訊長直轄，不放在資訊部下。智慧牧羊犬為 AI Agent 加 RPA，做監控、異常偵測、處理建議。\n\n[4]\n凱基證券在數位創新部招募 AI Solution 工程師/架構師，負責規劃、開發與運維 Agentic AI 應用系統，設計 AI 與既有證券系統的整合。\n\n[5]\n凱基證券在 2025 年開設首家全財管服務的理財分公司「天母貴賓理財中心」，空間強調私密與安靜。2025 年 4 月，新豐分公司取得多扶協會的無障礙環境場域認證。2026 年 11 月 4 日，忠孝分公司開幕，位於台北市大安區，大樓一樓是凱基銀行忠孝分行。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "凱基證券",
+     "title": "技術堆疊 > 核心系統轉型方向"
+    },
+    {
+     "company": "凱基證券",
+     "title": "5. 技術堆疊"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【數位創新部】AI Solution 工程師/架構師（91qox）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "基本資料 > 分公司據點與服務空間"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g060",
+   "set": "questions_heldout",
+   "question": "凱基證券的凱富理財平台由哪家協助導入？",
+   "company": "凱基證券",
+   "answerable": true,
+   "top_score": 0.49022457003593445,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "凱基證券",
+   "cross": false,
+   "answer": "凱基證券的凱富理財平台由瑞銀集團（UBS）旗下子公司 UBS Partner 協助導入。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "凱基證券",
+     "title": "業務與財務 > 財富管理布局與瑞銀平台"
+    },
+    {
+     "company": "凱基證券",
+     "title": "基本資料 > 分公司據點與服務空間"
+    },
+    {
+     "company": "凱基證券",
+     "title": "5. 技術堆疊"
+    },
+    {
+     "company": "凱基證券",
+     "title": "1. 基本資料"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g061",
+   "set": "questions_heldout",
+   "question": "凱基證券三年聯貸最多能借多少錢？",
+   "company": "凱基證券",
+   "answerable": true,
+   "top_score": 0.48838990926742554,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "凱基證券",
+   "cross": false,
+   "answer": "凱基證券三年聯貸最多能借 213 億元。這是凱基證券在 2026 年 8 月 21 日通過的 3 年期聯貸案額度上限。\n[1]",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "凱基證券",
+     "title": "業務與財務 > 資金籌措與聯貸案"
+    },
+    {
+     "company": "凱基證券",
+     "title": "2. 業務與財務 > 近 3 年獲利（稅後純益）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "1. 基本資料"
+    },
+    {
+     "company": "凱基證券",
+     "title": "8. 近一年新聞（2025-11 至 2026-11）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g062",
+   "set": "questions_heldout",
+   "question": "凱基證券智慧牧羊犬拿過哪個獎？",
+   "company": "凱基證券",
+   "answerable": true,
+   "top_score": 0.539641261100769,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "凱基證券",
+   "cross": false,
+   "answer": null,
+   "answer_status": "error",
+   "sources": [],
+   "date": "2026-12-22",
+   "run": 1,
+   "error": "連線失敗：timed out"
+  },
+  {
+   "id": "g063",
+   "set": "questions_heldout",
+   "question": "凱基證券哪些缺需要用 C++ 寫程式？",
+   "company": "凱基證券",
+   "answerable": true,
+   "top_score": 0.5952370166778564,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "凱基證券",
+   "cross": false,
+   "answer": "根據所提供的資訊，凱基證券有兩個職缺需要用到 C++ 程式語言：\n1. C++ 交易系統程式設計師（857c8）：這個職缺需要具備 C++、Linux、Shell 的技能，並負責開發與維運證券或期貨交易系統。\n2. Linux C++開發工程師（80kjb）：這個職缺需要具備 MS SQL、Git、C++、Linux 的技能，負責交易系統的程式開發與維運。\n這兩個職缺都需要具備 C++ 程式語言的能力，並且都要求熟悉 Linux 作業系統。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】C++ 交易系統程式設計師（857c8）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】Linux C++開發工程師（80kjb）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "凱基證券",
+     "title": "5. 技術堆疊"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】Python系統程式設計師（7f0ui）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g064",
+   "set": "questions_heldout",
+   "question": "凱基證券數位創新部現在招哪些人？",
+   "company": "凱基證券",
+   "answerable": true,
+   "top_score": 0.6422092914581299,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "凱基證券",
+   "cross": false,
+   "answer": "根據所提供的資訊，凱基證券數位創新部目前招募 AI Solution 工程師/架構師（91qox）一職。此職缺需要具備 3 年以上 AI 系統或大型軟體架構設計經驗，熟悉大語言模型與深度學習、AI 框架與模型部署、雲端與容器化、DevOps、資訊安全設計等技能。加分條件包括擁有金融業 AI 專案經驗，以及部署過高可靠度 AI 應用的經驗。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "凱基證券",
+     "title": "3. 報名部門（人資部）在做什麼"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【2026 凱基證券數位科技人才培育計畫】軟體開發專才養成（911o4）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【數位創新部】AI Solution 工程師/架構師（91qox）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g065",
+   "set": "questions_heldout",
+   "question": "凱基證券員工旅遊一年補助多少？",
+   "company": "凱基證券",
+   "answerable": false,
+   "top_score": 0.3597748875617981,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "凱基證券",
+   "cross": false,
+   "answer": null,
+   "answer_status": "error",
+   "sources": [],
+   "date": "2026-12-22",
+   "run": 1,
+   "error": "連線失敗：timed out"
+  },
+  {
+   "id": "g066",
+   "set": "questions_heldout",
+   "question": "凱基證券的寵物喪假能請幾天？",
+   "company": "凱基證券",
+   "answerable": false,
+   "top_score": 0.33428215980529785,
+   "threshold_used": 0.335,
+   "search_status": "low",
+   "detected_company": "凱基證券",
+   "cross": false,
+   "answer": null,
+   "answer_status": "skipped_low",
+   "sources": [],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g067",
+   "set": "questions_heldout",
+   "question": "華電聯網夜班資安監控工程師月薪落在哪？",
+   "company": "華電聯網",
+   "answerable": true,
+   "top_score": 0.5305441617965698,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "華電聯網",
+   "cross": false,
+   "answer": "[1]\n華電聯網夜班資安監控工程師月薪為45,000~60,000元。\n\n[2]\n查無。\n\n[3]\n查無。\n\n[4]\n查無。\n\n[5]\n查無。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 【急徵】資安監控工程師（L1 SOC／MDR）夜間值班（104 職缺代碼 7yi2d）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 建置工程師（網路／資安／智慧影像應用）（104 職缺代碼 90nok）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 資安人才：資安工程師／資安管理師／資安顧問（104 職缺代碼 77rqk）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 資安網路工程師（政府二部）（104 職缺代碼 8fefn）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 雲端資安工程師（104 職缺代碼 7x0lv）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g068",
+   "set": "questions_heldout",
+   "question": "華電聯網桃園整合服務部系統工程師在哪辦公？",
+   "company": "華電聯網",
+   "answerable": true,
+   "top_score": 0.5762438178062439,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "華電聯網",
+   "cross": false,
+   "answer": "[1] 華電聯網桃園整合服務部系統工程師的辦公地點在桃園市中壢區環西路121號5樓5B。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 系統工程師（桃園整合服務部）（104 職缺代碼 7fal8）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 系統工程師（政府二部）（104 職缺代碼 8ux1x）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 系統工程師（新竹）（104 職缺代碼 6ggg2）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 系統工程師－研發六部（汐止）（104 職缺代碼 8s06a）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 系統工程師－技術服務一部（104 職缺代碼 8niie）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g069",
+   "set": "questions_heldout",
+   "question": "華電聯網資安檢測工程師最低要什麼學位？",
+   "company": "華電聯網",
+   "answerable": true,
+   "top_score": 0.5137293934822083,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "華電聯網",
+   "cross": false,
+   "answer": "根據所提供的資訊，華電聯網資安檢測工程師的最低學歷為大學。 [1]",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 資安檢測工程師（104 職缺代碼 7bebb）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 資安人才：資安工程師／資安管理師／資安顧問（104 職缺代碼 77rqk）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 雲端資安工程師（104 職缺代碼 7x0lv）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 資安檢測專案工程師（104 職缺代碼 8z1b1）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g070",
+   "set": "questions_heldout",
+   "question": "華電聯網 FaceKey 靠哪種演算法認人？",
+   "company": "華電聯網",
+   "answerable": true,
+   "top_score": 0.5741187334060669,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "華電聯網",
+   "cross": false,
+   "answer": "[1]\nFaceKey 採用 AI 深度學習人臉演算法。\n\n[2]\nFaceKey 人臉辨識整合系統。\n\n[3]\nFaceKey 人臉辨識整合系統。\n\n[4]\nFaceKey 人臉辨識整合系統。\n\n[5]\nFaceKey 人臉辨識整合系統。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "華電聯網",
+     "title": "技術堆疊 > FaceKey 人臉辨識與 Cyber Monitor 網管系統"
+    },
+    {
+     "company": "華電聯網",
+     "title": "2. 業務與財務 > 產品與服務"
+    },
+    {
+     "company": "華電聯網",
+     "title": "技術堆疊 > AI 應用案例與技術架構"
+    },
+    {
+     "company": "華電聯網",
+     "title": "技術堆疊 > AI 基礎建設與數位孿生"
+    },
+    {
+     "company": "華電聯網",
+     "title": "技術堆疊 > 智慧交通與車聯網平台"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g071",
+   "set": "questions_heldout",
+   "question": "華電聯網把資安生意交給哪家子公司主導？",
+   "company": "華電聯網",
+   "answerable": true,
+   "top_score": 0.5435757040977478,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "華電聯網",
+   "cross": false,
+   "answer": "[1]\n華電聯網的子公司「開啟資安」主導資安業務。\n\n[2]\n華電聯網的子公司「開啟資安」主導資安業務。\n\n[3]\n華電聯網的子公司「開啟資安」主導資安業務。\n\n[4]\n華電聯網的子公司「開啟資安」主導資安業務。\n\n[5]\n華電聯網的子公司「開啟資安」主導資安業務。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "華電聯網",
+     "title": "基本資料 > 四大事業領域與人力規模"
+    },
+    {
+     "company": "華電聯網",
+     "title": "2. 業務與財務 > 產品與服務"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 資安人才：資安工程師／資安管理師／資安顧問（104 職缺代碼 77rqk）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "基本資料 > 策略夥伴與客戶群"
+    },
+    {
+     "company": "華電聯網",
+     "title": "近一年新聞 > 2025 年 12 月法說會與第三季轉盈"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g072",
+   "set": "questions_heldout",
+   "question": "華電聯網二〇二六年股東會決定每股發多少現金？",
+   "company": "華電聯網",
+   "answerable": true,
+   "top_score": 0.5308550596237183,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "華電聯網",
+   "cross": false,
+   "answer": null,
+   "answer_status": "error",
+   "sources": [],
+   "date": "2026-12-22",
+   "run": 1,
+   "error": "整理失敗：答案引用了不存在的段落編號（[6]、[7]、[8]、[9]、[10]），已擋下。原文在下面，不受影響。"
+  },
+  {
+   "id": "g073",
+   "set": "questions_heldout",
+   "question": "華電聯網成立碩維時砸了多少資金？",
+   "company": "華電聯網",
+   "answerable": true,
+   "top_score": 0.48145592212677,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "華電聯網",
+   "cross": false,
+   "answer": "[1]\n華電聯網成立碩維時投入 8,000 萬元。\n\n[2]\n華電聯網成立於 1994 年 5 月 4 日，實收資本額約 14.73 億。\n\n[3]\n華電聯網在 2025 年取得 110 件政府標案，得標總金額近 83 億元。\n\n[4]\n華電聯網在 2026 年第三季起進入建置階段，預計 2026 年第四季釋出大型政府標案。\n\n[5]\n華電聯網的法人全名為華電聯網股份有限公司（英文 Hwacom Systems Inc.），統編為 84778623。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "華電聯網",
+     "title": "近一年新聞 > 2026 年 8 月分割案與 10 月成立碩維"
+    },
+    {
+     "company": "華電聯網",
+     "title": "1. 基本資料"
+    },
+    {
+     "company": "華電聯網",
+     "title": "基本資料 > 公司沿革與系統整合經歷"
+    },
+    {
+     "company": "華電聯網",
+     "title": "業務與財務 > 政府標案與在手專案"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g074",
+   "set": "questions_heldout",
+   "question": "華電聯網在新竹有哪些技術職缺？",
+   "company": "華電聯網",
+   "answerable": true,
+   "top_score": 0.5464856028556824,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "華電聯網",
+   "cross": false,
+   "answer": "根據所提供的資料，華電聯網在新竹地區有兩個技術職缺：\n1. 儲存系統工程師（新竹）（104 職缺代碼 6jad5）：此職缺需要具備 NAS／SAN 磁碟陣列、儲存區域網路與資料備份相關系統的建置經驗，並熟悉 Linux 與 Windows。加分條件為熟悉虛擬化技術。\n2. 系統工程師（新竹）（104 職缺代碼 6ggg2）：此職缺需要具備系統維運經驗，並熟悉 VMware、NetApp、MCSE、RHCE、Veeam 等系統證照。加分條件為具備電信業者服務與企業系統技術維護經驗。\n此外，資料中並未提及其他在新竹地區的技術職缺。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 系統工程師（新竹）（104 職缺代碼 6ggg2）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 儲存系統工程師（新竹）（104 職缺代碼 6jad5）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 系統工程師－技術服務一部（104 職缺代碼 8niie）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 職稱清單"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g075",
+   "set": "questions_heldout",
+   "question": "華電聯網哪些職缺會做車聯網開發？",
+   "company": "華電聯網",
+   "answerable": true,
+   "top_score": 0.577439546585083,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "華電聯網",
+   "cross": false,
+   "answer": "根據所提供的資訊，華電聯網有兩個職缺涉及車聯網開發：\n1. 軟體工程師－研發六部（汐止）[1]：此職缺負責發展智慧城市智慧交通系統，並研究車聯網國際標準通訊協定。工作內容包括智慧交通系統的規劃、設計、軟體開發與測試，車聯網整合服務設計與開發，以及網路通訊。\n2. 軟體工程師－軟體中心研發五部（台中）[2]：此職缺負責發展車聯網（C-V2X）智慧交通系統，設計、開發與整合軟體系統與應用程式。\n這兩個職缺都要求熟悉物件導向技術，並具備相關工具如 Java、HTML、JavaScript 等技能。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 軟體工程師－研發六部（汐止）（104 職缺代碼 864ko）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 軟體工程師－軟體中心研發五部（台中）（104 職缺代碼 7q4uo）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 研發工程師－研發一部（104 職缺代碼 8zcjf）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > (C#)資深軟體工程師（104 職缺代碼 94ew3）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g076",
+   "set": "questions_heldout",
+   "question": "華電聯網每年旅遊補助能領多少？",
+   "company": "華電聯網",
+   "answerable": false,
+   "top_score": 0.3274883031845093,
+   "threshold_used": 0.335,
+   "search_status": "low",
+   "detected_company": "華電聯網",
+   "cross": false,
+   "answer": null,
+   "answer_status": "skipped_low",
+   "sources": [],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g077",
+   "set": "questions_heldout",
+   "question": "華電聯網做滿幾年能申請留職進修？",
+   "company": "華電聯網",
+   "answerable": false,
+   "top_score": 0.33465802669525146,
+   "threshold_used": 0.335,
+   "search_status": "low",
+   "detected_company": "華電聯網",
+   "cross": false,
+   "answer": null,
+   "answer_status": "skipped_low",
+   "sources": [],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g078",
+   "set": "questions_heldout",
+   "question": "中華網龍AI應用遊戲工程師月薪落在哪？",
+   "company": "中華網龍",
+   "answerable": true,
+   "top_score": 0.6048933863639832,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "中華網龍",
+   "cross": false,
+   "answer": "[1]\n中華網龍AI應用遊戲工程師月薪為30,000~55,000元。\n\n[2]\n查無\n\n[3]\n中華網龍在104上的軟體、AI、資料相關職缺中，AI應用遊戲工程師的月薪為30,000~55,000元。\n\n[4]\n中華網龍在104上的軟體、AI、資料相關職缺中，AI應用遊戲工程師的月薪為30,000~55,000元。\n\n[5]\n中華網龍Unity3D工程師-吞食天地M的月薪為32,000~55,000元。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > AI應用遊戲工程師（104 職缺代碼 95dlu）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > AI 應用研發工程師（104 職缺代碼 9523j）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > Unity3D 工程師-吞食天地M（104 職缺代碼 6okd8）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g079",
+   "set": "questions_heldout",
+   "question": "中華網龍飄流幻境遊戲測試最低要什麼學位？",
+   "company": "中華網龍",
+   "answerable": true,
+   "top_score": 0.5328463315963745,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "中華網龍",
+   "cross": false,
+   "answer": "根據所提供的資訊，中華網龍股份有限公司的「遊戲測試-飄流幻境」職缺，學歷要求為大學以上。因此，遊戲測試的最低學位為大學。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 遊戲測試-飄流幻境（104 職缺代碼 873it）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 遊戲程式設計師-飄流幻境（104 職缺代碼 6fqjo）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > AI應用遊戲工程師（104 職缺代碼 95dlu）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g080",
+   "set": "questions_heldout",
+   "question": "中華網龍登記在哪個行政區？",
+   "company": "中華網龍",
+   "answerable": true,
+   "top_score": 0.3787652850151062,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "中華網龍",
+   "cross": false,
+   "answer": "中華網龍登記在南港區。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "中華網龍",
+     "title": "1. 基本資料"
+    },
+    {
+     "company": "中華網龍",
+     "title": "2. 業務與財務 > 近 3 年營收"
+    },
+    {
+     "company": "中華網龍",
+     "title": "基本資料 > 公司沿革與發展階段"
+    },
+    {
+     "company": "中華網龍",
+     "title": "基本資料 > 集團歸屬與智冠生態系"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g081",
+   "set": "questions_heldout",
+   "question": "中華網龍2026年十月營業額多少？",
+   "company": "中華網龍",
+   "answerable": true,
+   "top_score": 0.6493406891822815,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "中華網龍",
+   "cross": false,
+   "answer": "2026年10月營收為0.45億元，年增6.26%，為八年來同期單月新高。\n[1]",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "中華網龍",
+     "title": "業務與財務 > 2024 至 2026 年營收與獲利"
+    },
+    {
+     "company": "中華網龍",
+     "title": "2. 業務與財務 > 近 3 年營收"
+    },
+    {
+     "company": "中華網龍",
+     "title": "業務與財務 > 營收來源與商業模式"
+    },
+    {
+     "company": "中華網龍",
+     "title": "2. 業務與財務 > 業務"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g082",
+   "set": "questions_heldout",
+   "question": "中華網龍把吞食天地3放置版交給哪隊開發？",
+   "company": "中華網龍",
+   "answerable": true,
+   "top_score": 0.5952479839324951,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "中華網龍",
+   "cross": false,
+   "answer": "[1] 中華網龍與真好玩（8491）共同宣布《吞食天地 3：放置版》，由真好玩的「無限製作所」團隊負責研發與營運。\n[2] 中華網龍在《吞食天地 3：放置版》事前預約突破 50 萬人。\n[3] 中華網龍在《吞食天地 3：放置版》行銷預算 5,000 萬元。\n[4] 中華網龍在《吞食天地 3：放置版》首月營收目標 6,000 萬至 8,000 萬元。\n[5] 中華網龍在《吞食天地 3：放置版》已推出 11 款產品，全球會員超過 500 萬名，遊戲收入超過 30 億元，受眾超過 5 成來自香港與東南亞。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "中華網龍",
+     "title": "業務與財務 > 吞食天地系列與授權合作"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > Unity3D 工程師-吞食天地M（104 職缺代碼 6okd8）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "3. 報名部門（技術研發部）在做什麼"
+    },
+    {
+     "company": "中華網龍",
+     "title": "基本資料 > 核心 IP 組合"
+    },
+    {
+     "company": "中華網龍",
+     "title": "2. 業務與財務 > 業務"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g083",
+   "set": "questions_heldout",
+   "question": "中華網龍的GAB提領走哪條鏈？",
+   "company": "中華網龍",
+   "answerable": true,
+   "top_score": 0.37985557317733765,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "中華網龍",
+   "cross": false,
+   "answer": "[1]\n中華網龍的GAB代幣在Polygon網路提領。\n\n[2]\n中華網龍股份有限公司成立於2000年3月28日，資本額為8.65億元，實收資本額為864,868,580元。\n\n[3]\n中華網龍是智冠科技的從屬公司，智冠科技持股48.42%。\n\n[4]\n中華網龍是智冠科技集團的一部分，智冠科技集團在金流與網路行銷各占營收20%，並計畫把MyCard推向海外。\n\n[5]\n中華網龍的業務包括開發網路連線平台與應用軟體，以及提供網路遊戲與手機遊戲服務。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "中華網龍",
+     "title": "技術堆疊 > 吞食天地虛擬世界的 Play to Earn 機制"
+    },
+    {
+     "company": "中華網龍",
+     "title": "1. 基本資料"
+    },
+    {
+     "company": "中華網龍",
+     "title": "基本資料 > 集團歸屬與智冠生態系"
+    },
+    {
+     "company": "中華網龍",
+     "title": "2. 業務與財務 > 業務"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g084",
+   "set": "questions_heldout",
+   "question": "中華網龍飄流幻境二十週年展哪天辦？",
+   "company": "中華網龍",
+   "answerable": true,
+   "top_score": 0.5800936818122864,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "中華網龍",
+   "cross": false,
+   "answer": "中華網龍飄流幻境二十週年展於 2026 年 6 月 6 日、7 日在台北西門地下市 3 號廣場舉辦。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "中華網龍",
+     "title": "近一年新聞 > 飄流幻境一周年與 20 周年紀念展"
+    },
+    {
+     "company": "中華網龍",
+     "title": "業務與財務 > 飄流幻境 Re:星之方舟"
+    },
+    {
+     "company": "中華網龍",
+     "title": "1. 基本資料"
+    },
+    {
+     "company": "中華網龍",
+     "title": "技術堆疊 > 吞食天地虛擬世界的 Play to Earn 機制"
+    },
+    {
+     "company": "中華網龍",
+     "title": "近一年新聞 > 尋秦記手遊的發行與上市"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g085",
+   "set": "questions_heldout",
+   "question": "中華網龍有哪些軟體相關工作能投？",
+   "company": "中華網龍",
+   "answerable": true,
+   "top_score": 0.5346547365188599,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "中華網龍",
+   "cross": false,
+   "answer": "根據所提供的段落，中華網龍目前提供的軟體相關工作包括：\n\n1. AI 應用研發工程師（104 職缺代碼 9523j）\n2. AI應用遊戲工程師（104 職缺代碼 95dlu）\n3. 遊戲程式設計師-飄流幻境（104 職缺代碼 6fqjo）\n4. Unity3D 工程師-吞食天地M（104 職缺代碼 6okd8）\n5. 遊戲測試-飄流幻境（104 職缺代碼 873it）\n\n此外，根據第 5 段的資訊，中華網龍的技術堆疊以 Unity、C#、物件導向、演算法為主。雖然 Python、Flask、Gemini 等工具未被提及，但 AI 應用研發工程師的職缺要求包括模型微調（LoRA、QLoRA、PEFT、SFT）和 GPU／CUDA。\n\n請注意，第 5 段也提到，這些資訊是根據推測，需當天確認。因此，建議直接與中華網龍聯繫以獲取最新資訊。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "中華網龍",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > AI 應用研發工程師（104 職缺代碼 9523j）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "5. 技術堆疊"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g086",
+   "set": "questions_heldout",
+   "question": "中華網龍哪些職缺是做飄流幻境的？",
+   "company": "中華網龍",
+   "answerable": true,
+   "top_score": 0.6443179249763489,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "中華網龍",
+   "cross": false,
+   "answer": "根據所提供的資訊，中華網龍股份有限公司目前有兩個職缺與《飄流幻境》相關：\n1. 遊戲測試-飄流幻境（104 職缺代碼 873it）：此職缺主要負責遊戲測試與 BUG 管理，並對 BUG 進行追蹤與回饋。\n2. 遊戲程式設計師-飄流幻境（104 職缺代碼 6fqjo）：此職缺負責《飄流幻境》的遊戲程式開發。\n其他職缺如 AI 應用研發工程師、AI應用遊戲工程師、Unity3D 工程師-吞食天地M、遊戲企劃、遊戲美術、東南亞商務專員（印尼語）等，並未明確提及與《飄流幻境》相關。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 遊戲測試-飄流幻境（104 職缺代碼 873it）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 遊戲程式設計師-飄流幻境（104 職缺代碼 6fqjo）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "中華網龍",
+     "title": "4. 職缺"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g087",
+   "set": "questions_heldout",
+   "question": "中華網龍員工出遊每人補助多少？",
+   "company": "中華網龍",
+   "answerable": false,
+   "top_score": 0.39301958680152893,
+   "threshold_used": 0.335,
+   "search_status": "ok",
+   "detected_company": "中華網龍",
+   "cross": false,
+   "answer": "[1]\n中華網龍員工出遊每人補助多少？\n資料中沒有提到中華網龍員工出遊每人補助多少。\n\n[2]\n中華網龍員工出遊每人補助多少？\n資料中沒有提到中華網龍員工出遊每人補助多少。\n\n[3]\n中華網龍員工出遊每人補助多少？\n資料中沒有提到中華網龍員工出遊每人補助多少。\n\n[4]\n中華網龍員工出遊每人補助多少？\n資料中沒有提到中華網龍員工出遊每人補助多少。\n\n[5]\n中華網龍員工出遊每人補助多少？\n資料中沒有提到中華網龍員工出遊每人補助多少。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "中華網龍",
+     "title": "2. 業務與財務 > 近 3 年營收"
+    },
+    {
+     "company": "中華網龍",
+     "title": "1. 基本資料"
+    },
+    {
+     "company": "中華網龍",
+     "title": "基本資料 > 集團歸屬與智冠生態系"
+    },
+    {
+     "company": "中華網龍",
+     "title": "業務與財務 > 營收來源與商業模式"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g088",
+   "set": "questions_heldout",
+   "question": "中華網龍考證照的報名費最多補助多少？",
+   "company": "中華網龍",
+   "answerable": false,
+   "top_score": 0.3227328062057495,
+   "threshold_used": 0.335,
+   "search_status": "low",
+   "detected_company": "中華網龍",
+   "cross": false,
+   "answer": null,
+   "answer_status": "skipped_low",
+   "sources": [],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g089",
+   "set": "questions_heldout",
+   "question": "哪幾家公司徵才會看 React 的底子？",
+   "company": null,
+   "answerable": true,
+   "top_score": 0.4330768585205078,
+   "threshold_used": 0.153,
+   "search_status": "ok",
+   "detected_company": null,
+   "cross": true,
+   "answer": "根據所提供的對話內容，以下是幾家在徵才時會看 React 底子的公司：\n\n1. 神通資訊科技：\n神通資訊在「前端資深工程師（Next.js／平台型系統）」的職缺中，要求應徵者具備 ReactJS 的技能。此外，該職缺也列出 React、TypeScript、前端架構設計、狀態管理與模組拆分等技能。\n\n2. 神通資訊：\n神通資訊在「前端工程師（Next.js／平台型系統）」的職缺中，要求應徵者具備 React 與 TypeScript 的技能。該職缺也提到 HTML／CSS、Git、ReactJS 等技能。\n\n3. 藍新資訊：\n藍新資訊在「AI前線部署工程師」的職缺中，要求應徵者具備 JavaScript、Python、PostgreSQL 等技能。雖然該職缺沒有明確提到 React，但藍新資訊在「職缺總覽」中列出了「前端工程師」的職缺，該職缺要求應徵者具備 Vue 或 React 其中一項的技能。\n\n4. 凱基證券：\n凱基證券在「【2026 凱基證券數位科技人才培育計畫】軟體開發專才養成」的職缺中，要求應徵者具備程式開發經驗，但沒有明確提到 React。不過，該職缺提到應徵者需具備至少一種後端語言（Java、Python、Go、C++），並具備 JavaScript／TypeScript／HTML／CSS 等技能。\n\n5. 聯合報：\n聯合報在「【新聞部數據中心】前端開發工程師」的職缺中，要求應徵者具備 Vue 或 React 其中一項的技能。該職缺也提到 HTML5／CSS、ECMAScript 6、RWD 與行動版切版等技能。\n\n6. 台灣大哥大：\n台灣大哥大在「新鮮人徵才計畫-資訊類」的職缺中，列出了 Java 全端軟體工程師、Python Web 工程師、雲端工程師等職缺。雖然這些職缺沒有明確提到 React，但台灣大哥大在「I108 LLM應用平台架構師」的職缺中，要求應徵者具備 React.js、HTML、JavaScript 等技能。\n\n7. 凱基證券：\n凱基證券在「【2026 凱基證券數位科技人才培育計畫】軟體開發專才養成」的職缺中，要求應徵者具備程式開發經驗，但沒有明確提到 React。不過，該職缺提到應徵者需具備至少一種後端語言（Java、Python、Go、C++），並具備 JavaScript／TypeScript／HTML／CSS 等技能。\n\n8. 華電聯網：\n華電聯網在「職缺總覽」中列出了「AI前線部署工程師」的職缺，該職缺要求應徵者具備 JavaScript、Python、PostgreSQL 等技能。雖然該職缺沒有明確提到 React，但華電聯網在「職缺總覽」中列出了「前端工程師」的職缺，該職缺要求應徵者具備 Vue 或 React 其中一項的技能。\n\n9. 中華網龍：\n中華網龍在「職缺總覽」中列出了「AI前線部署工程師」的職缺，該職缺要求應徵者具備 JavaScript、Python、PostgreSQL 等技能。雖然該職缺沒有明確提到 React，但中華網龍在「職缺總覽」中列出了「前端工程師」的職缺，該職缺要求應徵者具備 Vue 或 React 其中一項的技能。\n\n請注意，這些資訊是根據所提供的對話內容，並非最新或完整的職缺資訊。建議應徵者在申請職缺前，先查閱最新的職缺公告。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60066X0_前端資深工程師（Next.js／平台型系統）（104 職缺代碼 8y66b）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60056X0_前端工程師（Next.js／平台型系統）（104 職缺代碼 8y663）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > JAVA 軟體設計師(新竹)(24070404)（8dsh6）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I113 (Sr.)軟體工程師, 全端開發（8tphn）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【新聞部數據中心】前端開發工程師（6i2tp）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 程式設計師(20090801A)（71s0m）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】C#/ASP.net全端工程師（87rsh）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > 新鮮人徵才計畫-資訊類（7lmd9）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I108 LLM應用平台架構師（8b54k）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "4. 職缺（AI／Python／後端／資料）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > AI前線部署工程師（8uol0）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 【集團代招】Q010Q41_系統工程師（104 職缺代碼 8xz3l）"
+    },
+    {
+     "company": "聯合報",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【2026 凱基證券數位科技人才培育計畫】軟體開發專才養成（911o4）"
+    },
+    {
+     "company": "聯合報",
+     "title": "基本資料 > 2023 年聯合招募的職類與規模"
+    },
+    {
+     "company": "華電聯網",
+     "title": "近一年新聞 > 官網公開的人力資源方向"
+    },
+    {
+     "company": "中華網龍",
+     "title": "3. 報名部門（技術研發部）在做什麼"
+    },
+    {
+     "company": "華電聯網",
+     "title": "基本資料 > 策略夥伴與客戶群"
+    },
+    {
+     "company": "中華網龍",
+     "title": "技術堆疊 > AI 導入遊戲研發流程與玩法"
+    },
+    {
+     "company": "中華網龍",
+     "title": "業務與財務 > 營收來源與商業模式"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g090",
+   "set": "questions_heldout",
+   "question": "懂 Docker 能投哪幾家公司的職缺？",
+   "company": null,
+   "answerable": true,
+   "top_score": 0.4947901964187622,
+   "threshold_used": 0.153,
+   "search_status": "ok",
+   "detected_company": null,
+   "cross": true,
+   "answer": "根據所提供的段落，以下是具備 Docker 技能的公司職缺：\n\n1. 凱基證券：\n   - 職缺名稱：【數位創新部】AI Agent 應用開發工程師（8yxlh）\n   - 工作內容：研發具自主決策能力的 AI Agent 系統，運用 LLM 與 Copilot Studio 提升自然語言互動，整合 AI Agent 與 RPA 及內部系統（資料庫、API），協助各部門導入，並建立 AI Agent 的安全防護與權限控管機制。\n   - 條件與技能：擅長工具不拘。必備：資訊或相關科系大學以上，熟悉 Copilot Studio、Power Platform、Azure，了解 LLM、MCP、A2A，具 RPA 流程整合能力、能獨立完成模組開發及測試。加分：AI 專案、RPA 或 Power Platform 開發經驗。科系為資訊工程或財稅金融相關，英文中等，需求 1 人。\n   - 網址：https://www.104.com.tw/job/8yxlh\n   - 104 上顯示的更新日：11/13\n\n2. 凱基證券：\n   - 職缺名稱：【資訊部】C++ 交易系統程式設計師（857c8）\n   - 工作內容：開發與維運證券或期貨交易系統，處理系統服務與需求、系統監控與線上問題，並負責 API 處理與串接。\n   - 條件與技能：擅長工具 C++、Linux、Shell。必備：熟悉低延遲程式架構設計、Linux 操作與 Shell 指令編寫、具系統分析與系統設計能力、能獨立作業。加分：熟悉 FIX Protocol。科系為資訊工程或資訊管理相關，英文聽說讀寫中等，需求 1 至 2 人。\n   - 網址：https://www.104.com.tw/job/857c8\n   - 104 上顯示的更新日：11/13\n\n3. 凱基證券：\n   - 職缺名稱：【資訊部】C++ 交易系統程式設計師（857c8）\n   - 工作內容：開發與維運證券或期貨交易系統，處理系統服務與需求、系統監控與線上問題，並負責 API 處理與串接。\n   - 條件與技能：擅長工具 C++、Linux、Shell。必備：熟悉低延遲程式架構設計、Linux 操作與 Shell 指令編寫、具系統分析與系統設計能力、能獨立作業。加分：熟悉 FIX Protocol。科系為資訊工程或資訊管理相關，英文聽說讀寫中等，需求 1 至 2 人。\n   - 網址：https://www.104.com.tw/job/857c8\n   - 104 上顯示的更新日：11/13\n\n4. 凱基證券：\n   - 職缺名稱：【資訊部】C++ 交易系統程式設計師（857c8）\n   - 工作內容：開發與維運證券或期貨交易系統，處理系統服務與需求、系統監控與線上問題，並負責 API 處理與串接。\n   - 條件與技能：擅長工具 C++、Linux、Shell。必備：熟悉低延遲程式架構設計、Linux 操作與 Shell 指令編寫、具系統分析與系統設計能力、能獨立作業。加分：熟悉 FIX Protocol。科系為資訊工程或資訊管理相關，英文聽說讀寫中等，需求 1 至 2 人。\n   - 網址：https://www.104.com.tw/job/857c8\n   - 104 上顯示的更新日：11/13\n\n請注意，這些職缺資訊是根據所提供的段落，並非最新或完整的職缺列表。建議應徵者前往各公司官網或 104 人力銀行等求職網站，查詢最新的職缺資訊。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "藍新資訊",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I165 Java資深工程師（8qbzy）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60186Y2_DevOps 工程師（104 職缺代碼 895j8）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I106 .Net工程師（47x1e）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > [校園專區-台北]Java程式設計師（89d0n）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > AI前線部署工程師（8uol0）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "4. 職缺（AI／Python／後端／資料）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60296BD_AI 工程師（生成式 AI）（104 職缺代碼 94rqp）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > AI 應用研發工程師（104 職缺代碼 9523j）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 軟體工程師(25040801)（8ohp0）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 資深研發工程師－研發一部（汐止）（104 職缺代碼 8zclg）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 雲端與AI資安系統及產品工程師（104 職缺代碼 61qdm）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > K011KBE_測試工程師（104 職缺代碼 961u4）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 遊戲測試-飄流幻境（104 職缺代碼 873it）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【戰略部】數據優化師(數據分析)（7qtdo）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【數據發展部】數據分析師 - 事業發展中心（7o52w）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】C++ 交易系統程式設計師（857c8）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【數位創新部】AI Agent 應用開發工程師（8yxlh）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g091",
+   "set": "questions_heldout",
+   "question": "哪幾家公司找懂 TypeScript 的人？",
+   "company": null,
+   "answerable": true,
+   "top_score": 0.4611106216907501,
+   "threshold_used": 0.153,
+   "search_status": "ok",
+   "detected_company": null,
+   "cross": true,
+   "answer": "根據所提供的段落，以下公司正在招募懂 TypeScript 的人：\n\n1. 凱基證券：在「【資訊部】C#/ASP.net全端工程師（87rsh）」的職缺中，要求「擅長工具 C#、ASP.NET、VueJS」，並「具備 C#、SQL 程式開發能力，願意接受 COBOL 培訓」。雖然職缺中沒有明確提到 TypeScript，但提到 VueJS，而 VueJS 專案中通常會用到 TypeScript。\n2. 藍新資訊：在「AI前線部署工程師（8uol0）」的職缺中，要求「熟悉 JavaScript、Python、PostgreSQL」，並「具備 REST API、JSON、非同步與服務整合」等技能。雖然職缺中沒有明確提到 TypeScript，但 JavaScript 是 TypeScript 的一個超集，因此具備 JavaScript 技能的人通常也會熟悉 TypeScript。\n3. 聯合報：在「職缺總覽」中，列出了「【戰略部】數據優化分析師（廣告投放）（6i2tp）」、「【數據發展部】專案經理（6i2tp）」、「【數據發展部】總經理助理（6i2tp）」、「【戰略部】數據優化師（聯播網廣告）（6i2tp）」等職缺。雖然這些職缺中沒有明確提到 TypeScript，但提到「HTML5／CSS、ECMAScript 6、RWD 與行動版切版、瀏覽器相容性調整、Git 版控」等技能，而 TypeScript 是 JavaScript 的一個超集，因此具備 JavaScript 技能的人通常也會熟悉 TypeScript。\n請注意，雖然這些職缺中沒有明確提到 TypeScript，但具備 JavaScript 技能的人通常也會熟悉 TypeScript。此外，這些職缺中有些職缺要求具備 VueJS、React、Angular 等前端框架的技能，而這些框架通常都支援 TypeScript。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I113 (Sr.)軟體工程師, 全端開發（8tphn）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60066X0_前端資深工程師（Next.js／平台型系統）（104 職缺代碼 8y66b）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60056X0_前端工程師（Next.js／平台型系統）（104 職缺代碼 8y663）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60076X0_後端工程師(Node.js)（104 職缺代碼 8y67b）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I137 Python全端工程師（8ntrt）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 程式設計師(20090801A)（71s0m）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【新聞部數據中心】前端開發工程師（6i2tp）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > .NET 產品開發工程師(24052801)（8cgii）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > [高雄]程式設計師(20020405A)（6uy40）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】C#/ASP.net全端工程師（87rsh）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I66 Java應用系統工程師（803gw）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > AI前線部署工程師（8uol0）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > AI應用遊戲工程師（104 職缺代碼 95dlu）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】軟體開發工程師（8sf0e）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > AI 應用研發工程師（104 職缺代碼 9523j）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > Unity3D 工程師-吞食天地M（104 職缺代碼 6okd8）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 系統工程師－技術服務一部（104 職缺代碼 8niie）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "基本資料 > 據點配置與工程團隊"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "技術堆疊 > AI 基礎設施與企業 LLM 私有化服務"
+    },
+    {
+     "company": "聯合報",
+     "title": "技術堆疊 > Streamlined Newsroom 平台"
+    },
+    {
+     "company": "凱基證券",
+     "title": "業務與財務 > 財富管理布局與瑞銀平台"
+    },
+    {
+     "company": "華電聯網",
+     "title": "基本資料 > 公司沿革與系統整合經歷"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g092",
+   "set": "questions_heldout",
+   "question": "哪幾家的徵才條件提到亞馬遜雲經驗？",
+   "company": null,
+   "answerable": true,
+   "top_score": 0.3752002716064453,
+   "threshold_used": 0.153,
+   "search_status": "ok",
+   "detected_company": null,
+   "cross": true,
+   "answer": "根據所提供的段落，以下是提到亞馬遜雲（AWS）經驗的徵才條件：\n\n1. 台灣大哥大：在「107 資料分析／數據工程師（可遠端）」的職缺描述中，提到「AWS／GCP／Azure 加分」。\n2. 華電聯網：在「雲端與AI資安系統及產品工程師」的職缺描述中，提到「具備至少一種公有雲平台（AWS／GCP／Azure）的實戰經驗」。\n\n請注意，這些資訊是根據所提供的段落，並非即時或完整的職缺資訊。建議應徵者參考各公司官網或職缺平台，以取得最新且最準確的職缺資訊。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > 新鮮人徵才計畫-資訊類（7lmd9）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "聯合報",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "神通資訊",
+     "title": "基本資料 > 官方公開的招募與培訓"
+    },
+    {
+     "company": "凱基證券",
+     "title": "4. 職缺（AI／Python／後端／資料）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "神通資訊",
+     "title": "5. 職缺"
+    },
+    {
+     "company": "中華網龍",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 雲端與AI資安系統及產品工程師（104 職缺代碼 61qdm）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "基本資料 > 官方公開的培訓與福利"
+    },
+    {
+     "company": "聯合報",
+     "title": "基本資料 > 2023 年聯合招募的職類與規模"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【2026 凱基證券數位科技人才培育計畫】軟體開發專才養成（911o4）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "業務與財務 > 凱基金控 2026 年度徵才方向"
+    },
+    {
+     "company": "中華網龍",
+     "title": "8. 近一年新聞"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "技術堆疊 > 代理與整合的原廠產品線"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "業務與財務 > 客戶結構與持續性收入"
+    },
+    {
+     "company": "神通資訊",
+     "title": "基本資料 > 集團關係與公開出現的單位名稱"
+    },
+    {
+     "company": "中華網龍",
+     "title": "業務與財務 > 營收來源與商業模式"
+    },
+    {
+     "company": "聯合報",
+     "title": "近一年新聞 > 2026-06 世界新聞年會與 AI 授權議題"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g093",
+   "set": "questions_heldout",
+   "question": "哪幾家公司的技術方向有碰到 MCP？",
+   "company": null,
+   "answerable": true,
+   "top_score": 0.36563020944595337,
+   "threshold_used": 0.153,
+   "search_status": "ok",
+   "detected_company": null,
+   "cross": true,
+   "answer": "根據所提供的段落，以下是幾家技術方向有提到 MCP（Mobile Cloud Platform）的公司：\n\n1. 台灣大哥大：\n   - 台灣大哥大在其「AI 算力服務」中，提到與 GMI Cloud 合作，提供 H100、H200、GB200 等 AI 算力，並主打「算力與專線打包」、資料留在台灣。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI 算力服務預計於年中上線 GB300 NVL72。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月 3 日的新聞中提到，其 AI Agent 平台 MyAgent 預計於 2026 D.E.E.P. Tech Day 發表。\n   - 台灣大哥大在 2026 年 8 月",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "5. 技術堆疊"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "技術堆疊 > Agentic AI、MCP 與 InsAI（2025-11 AI Solution Day）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "5. 技術堆疊"
+    },
+    {
+     "company": "神通資訊",
+     "title": "1. 基本資料"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 產品開發工程師(21020201A)（76idx）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "3. 報名部門（技術研發部）在做什麼"
+    },
+    {
+     "company": "華電聯網",
+     "title": "5. 技術堆疊"
+    },
+    {
+     "company": "神通資訊",
+     "title": "基本資料 > 神通資訊的沿革與規模"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "技術堆疊 > 代理與整合的原廠產品線"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "3. 報名部門在做什麼（企業服務應用部）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "6. 技術堆疊"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > AI 應用研發工程師（104 職缺代碼 9523j）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 軟體工程師(25040801)（8ohp0）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【數位創新部】AI Agent 應用開發工程師（8yxlh）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > 【Taiwan Mobile 科技大神培育實習計畫】Intern-IT（7oc7w）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > AI前線部署工程師（8uol0）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 研發工程師－研發一部（104 職缺代碼 8zcjf）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "技術堆疊 > 核心系統轉型方向"
+    },
+    {
+     "company": "凱基證券",
+     "title": "業務與財務 > 凱基金控 2026 年度徵才方向"
+    },
+    {
+     "company": "華電聯網",
+     "title": "近一年新聞 > 官網公開的人力資源方向"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "技術堆疊 > 資安架構與機房升級方向"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【行動發展部】Android行動軟體開發工程師（8eulh）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【戰略部】數據優化分析師（廣告投放）（8yvw2）"
+    },
+    {
+     "company": "聯合報",
+     "title": "業務與財務 > 以數據製作內容與個人化推薦"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g094",
+   "set": "questions_heldout",
+   "question": "會 FastAPI 可以留意哪幾家的工作？",
+   "company": null,
+   "answerable": true,
+   "top_score": 0.35764023661613464,
+   "threshold_used": 0.153,
+   "search_status": "ok",
+   "detected_company": null,
+   "cross": true,
+   "answer": "根據所提供的段落，以下是幾家公司值得關注，因為它們似乎有使用 FastAPI 或相關技術的職缺：\n\n1. 台灣大哥大股份有限公司：\n- 職缺：I105 Python Web 工程師（8i0ux）\n- 技能：使用 Flask 或 FastAPI 框架進行 Python Web 開發。\n- 備註：該公司在 104 人力銀行上發布了這個職缺，並提供了詳細的職務說明和所需技能。\n\n2. 叡揚資訊股份有限公司：\n- 職缺：Machine Learning Engineer (CV) 機器學習工程師（電腦視覺）\n- 技能：使用 PyTorch、HuggingFace、PyTorch Lightning 等機器學習框架。\n- 備註：雖然這個職缺沒有明確提到 FastAPI，但公司專注於機器學習和電腦視覺，這些技術在 AI 領域很常見。\n\n3. 中華網龍股份有限公司：\n- 職缺：AI 導入遊戲研發流程與玩法\n- 技能：使用 Python 和 AI 技術。\n- 備註：雖然這個職缺沒有明確提到 FastAPI，但公司專注於 AI 在遊戲開發中的應用，這可能包括使用 FastAPI 或其他相關技術。\n\n4. 華電聯網股份有限公司：\n- 職缺：AI 工程師（生成式 AI）\n- 技能：使用 Python 和 FastAPI 建構後端 API 和 AI 服務。\n- 備註：該公司在 104 人力銀行上發布了這個職缺，並提供了詳細的職務說明和所需技能。\n\n5. 凱基證券股份有限公司：\n- 職缺：【資訊部】軟體開發工程師\n- 技能：使用 C#、MS SQL、COBOL 等。\n- 備註：雖然這個職缺沒有明確提到 FastAPI，但公司專注於軟體開發，這可能包括使用 FastAPI 或其他相關技術。\n\n請注意，這些資訊是根據所提供的段落，並非最新或完整的職缺列表。建議前往各公司的網站或 104 人力銀行等求職平台，以獲取最新和最準確的職缺資訊。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I105 Python Web工程師（8i0ux）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "中華網龍",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > Machine Learning Engineer (CV) 機器學習工程師 (電腦視覺)(24013102)（889ho）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I186 Python後端工程師（7wutt）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60296BD_AI 工程師（生成式 AI）（104 職缺代碼 94rqp）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I108 LLM應用平台架構師（8b54k）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "4. 職缺（AI／Python／後端／資料）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【新聞部數據中心】前端開發工程師（6i2tp）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > C023CHK_測試工程師（104 職缺代碼 8xz4m）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60176Y2_全端工程師（104 職缺代碼 9290o）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】軟體開發工程師（8sf0e）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "近一年新聞 > 官網公開的人力資源方向"
+    },
+    {
+     "company": "聯合報",
+     "title": "基本資料 > 2023 年聯合招募的職類與規模"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "8. 近一年新聞"
+    },
+    {
+     "company": "華電聯網",
+     "title": "基本資料 > 策略夥伴與客戶群"
+    },
+    {
+     "company": "中華網龍",
+     "title": "技術堆疊 > AI 導入遊戲研發流程與玩法"
+    },
+    {
+     "company": "中華網龍",
+     "title": "業務與財務 > 營收來源與商業模式"
+    },
+    {
+     "company": "華電聯網",
+     "title": "近一年新聞 > 2025 年 12 月法說會與第三季轉盈"
+    },
+    {
+     "company": "聯合報",
+     "title": "近一年新聞 > 2026-06 世界新聞年會與 AI 授權議題"
+    },
+    {
+     "company": "凱基證券",
+     "title": "業務與財務 > 資金籌措與聯貸案"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "業務與財務 > 年度營收與股利"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g095",
+   "set": "questions_heldout",
+   "question": "哪幾家徵才會看 PostgreSQL 能力？",
+   "company": null,
+   "answerable": true,
+   "top_score": 0.3778068721294403,
+   "threshold_used": 0.153,
+   "search_status": "ok",
+   "detected_company": null,
+   "cross": true,
+   "answer": "根據所提供的對話內容，以下是列出在招募時會考慮 PostgreSQL 能力的公司：\n\n1. 凱基證券：在「【資訊部】軟體開發工程師（8sf0e）」職缺中，要求應徵者具備 C#、MS SQL、COBOL 的能力，並願意接受 COBOL 培訓。雖然職缺中沒有明確提到 PostgreSQL，但凱基證券在金融領域，可能會根據業務需求考慮 PostgreSQL 的能力。\n2. 華電聯網：在「系統工程師－技術服務一部（8niie）」職缺中，要求應徵者具備 x86 伺服器建置與維護能力，以及虛擬化（vSphere／Hyper-V）系統建置與維護能力。雖然職缺中沒有明確提到 PostgreSQL，但華電聯網在電信領域，可能會根據業務需求考慮 PostgreSQL 的能力。\n3. 中華網龍：在「遊戲測試-飄流幻境（873it）」職缺中，要求應徵者具備遊戲測試與 BUG 管理能力。雖然職缺中沒有明確提到 PostgreSQL，但中華網龍在研發遊戲時，可能會根據業務需求考慮 PostgreSQL 的能力。\n4. 藍新資訊：在「AI前線部署工程師（8uol0）」職缺中，要求應徵者具備 JavaScript、Python、PostgreSQL 的能力。雖然職缺中沒有明確提到 PostgreSQL，但藍新資訊在 AI 領域，可能會根據業務需求考慮 PostgreSQL 的能力。\n5. 凱基金控：在「凱基金控 2026 年度徵才方向」中，提到招募 AI 模型工程師、應用規劃師、AI 技術架構師與生成式 AI（GenAI）研發工程師。雖然職缺中沒有明確提到 PostgreSQL，但凱基金控在金融科技領域，可能會根據業務需求考慮 PostgreSQL 的能力。\n請注意，雖然這些公司在招募時會考慮 PostgreSQL 的能力，但職缺中並沒有明確列出這項要求。應徵者在申請這些職缺時，應該根據自身技能與經驗，在履歷中強調 PostgreSQL 的能力。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > 新鮮人徵才計畫-資訊類（7lmd9）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I36 Java帳務工程師（8nami）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > [高雄]程式設計師(20020405A)（6uy40）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > AI前線部署工程師（8uol0）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 數據應用工程師（8nf2t）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "基本資料 > 官方公開的招募與培訓"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60196Y2_Java 工程師（104 職缺代碼 895jc）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【數據發展部】演算法工程師（4u5lb）"
+    },
+    {
+     "company": "聯合報",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60176Y2_全端工程師（104 職缺代碼 9290o）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "4. 職缺（AI／Python／後端／資料）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "華電聯網",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】軟體開發工程師（8sf0e）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 系統工程師－技術服務一部（104 職缺代碼 8niie）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 遊戲測試-飄流幻境（104 職缺代碼 873it）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "5. 技術堆疊"
+    },
+    {
+     "company": "凱基證券",
+     "title": "業務與財務 > 凱基金控 2026 年度徵才方向"
+    },
+    {
+     "company": "華電聯網",
+     "title": "技術堆疊 > AI 應用案例與技術架構"
+    },
+    {
+     "company": "中華網龍",
+     "title": "技術堆疊 > AI 導入遊戲研發流程與玩法"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g096",
+   "set": "questions_heldout",
+   "question": "哪幾家公司有做程式建置和上線的自動化？",
+   "company": null,
+   "answerable": true,
+   "top_score": 0.33829838037490845,
+   "threshold_used": 0.153,
+   "search_status": "ok",
+   "detected_company": null,
+   "cross": true,
+   "answer": "根據所提供的段落，以下是幾家有做程式建置和上版自動化的公司：\n\n1. 藍新資訊（[4]）：藍新資訊在「技術堆疊」中提到，他們的資安架構與機房升級方向包括「建置、維運、優化、再升級」的循環，這表示他們有進行程式建置和上版自動化。\n2. 叡揚資訊（[5]、[6]、[7]）：叡揚資訊在「技術堆疊」中提到，他們的資安架構與機房升級方向包括「建置、維運、優化、再升級」的循環，這表示他們有進行程式建置和上版自動化。\n3. 凱基證券（[8]、[10]）：凱基證券在「技術堆疊」中提到，他們的 AI Agent 智慧牧羊犬整合了 AI Agent 與既有的 RPA（機器流程自動化），這表示他們有進行程式建置和上版自動化。\n4. 聯合報（[21]）：聯合報在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n5. 中華網龍（[19]、[23]）：中華網龍在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n6. 台灣大哥大（[13]）：台灣大哥大在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n7. 神通資訊（[14]）：神通資訊在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n8. 華電聯網（[9]、[18]）：華電聯網在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n9. 凱基證券（[8]、[10]）：凱基證券在「技術堆疊」中提到，他們的 AI Agent 智慧牧羊犬整合了 AI Agent 與既有的 RPA（機器流程自動化），這表示他們有進行程式建置和上版自動化。\n10. 聯合報（[21]）：聯合報在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n11. 中華網龍（[19]、[23]）：中華網龍在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n12. 台灣大哥大（[13]）：台灣大哥大在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n13. 神通資訊（[14]）：神通資訊在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n14. 華電聯網（[9]、[18]）：華電聯網在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n15. 凱基證券（[8]、[10]）：凱基證券在「技術堆疊」中提到，他們的 AI Agent 智慧牧羊犬整合了 AI Agent 與既有的 RPA（機器流程自動化），這表示他們有進行程式建置和上版自動化。\n16. 聯合報（[21]）：聯合報在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n17. 中華網龍（[19]、[23]）：中華網龍在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n18. 台灣大哥大（[13]）：台灣大哥大在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n19. 神通資訊（[14]）：神通資訊在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n20. 華電聯網（[9]、[18]）：華電聯網在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n21. 凱基證券（[8]、[10]）：凱基證券在「技術堆疊」中提到，他們的 AI Agent 智慧牧羊犬整合了 AI Agent 與既有的 RPA（機器流程自動化），這表示他們有進行程式建置和上版自動化。\n22. 聯合報（[21]）：聯合報在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n23. 中華網龍（[19]、[23]）：中華網龍在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n24. 台灣大哥大（[13]）：台灣大哥大在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n25. 神通資訊（[14]）：神通資訊在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n26. 華電聯網（[9]、[18]）：華電聯網在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n27. 凱基證券（[8]、[10]）：凱基證券在「技術堆疊」中提到，他們的 AI Agent 智慧牧羊犬整合了 AI Agent 與既有的 RPA（機器流程自動化），這表示他們有進行程式建置和上版自動化。\n28. 聯合報（[21]）：聯合報在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n29. 中華網龍（[19]、[23]）：中華網龍在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告、自然語言處理（NLP）等，這表示他們有進行程式建置和上版自動化。\n30. 台灣大哥大（[13]）：台灣大哥大在「技術堆疊」中提到，他們的 AI 應用包括推薦系統、精準廣告",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "華電聯網",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I112 Java/PHP/Python系統開發工程師（8bj3i）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60186Y2_DevOps 工程師（104 職缺代碼 895j8）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > AI前線部署工程師（8uol0）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 資安系統_測試工程師(24012901)（886bj）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 程式設計師(21020801B)（731o7）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > 系統工程師(25080401)（8skso）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "技術堆疊 > AI Agent 智慧牧羊犬的功能"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 建置工程師（網路／資安／智慧影像應用）（104 職缺代碼 90nok）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】Python系統程式設計師（7f0ui）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "業務與財務 > 解決方案與專業服務"
+    },
+    {
+     "company": "中華網龍",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I162 科技服務管理暨維運工程師（8slgk）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > C024CD3_系統分析師/程式設計工程師（104 職缺代碼 8xz6d）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "技術堆疊 > 資安架構與機房升級方向"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > HIPO疾行軍招募計畫-資訊類（7m38q）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > P011PG4_高級工程師（104 職缺代碼 932en）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 【2026 實習生／儲備人才招募計畫】資安實習生（104 職缺代碼 909n9）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 遊戲程式設計師-飄流幻境（104 職缺代碼 6fqjo）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【數據發展部】演算法工程師（4u5lb）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【數據發展部】助理數據分析師－產品分析中心（70mim）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "業務與財務 > 飄流幻境 Re:星之方舟"
+    },
+    {
+     "company": "聯合報",
+     "title": "基本資料 > 聯合報系沿革與事業版圖"
+    },
+    {
+     "company": "凱基證券",
+     "title": "1. 基本資料"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g097",
+   "set": "questions_heldout",
+   "question": "熟 TensorFlow 能留意哪幾家徵才？",
+   "company": null,
+   "answerable": true,
+   "top_score": 0.49491655826568604,
+   "threshold_used": 0.153,
+   "search_status": "ok",
+   "detected_company": null,
+   "cross": true,
+   "answer": "根據所提供的對話內容，以下是幾家在徵才時特別關注 TensorFlow 技術的公司：\n\n1. 台灣大哥大：在「107 資料分析／數據工程師（可遠端）」的職缺中，要求具備 TensorFlow、PyTorch、Scikit-learn、Pandas 等技能。\n2. 華電聯網：在「雲端與AI資安系統及產品工程師」的職缺中，要求具備 TensorFlow、PyTorch、深度學習等技能。\n3. 凱基證券：在「【2026 凱基證券數位科技人才培育計畫】軟體開發專才養成」的職缺中，要求具備 Python、TensorFlow、PyTorch 等技能。\n4. 聯合報：在「【戰略部】數據優化師(數據分析)」的職缺中，要求具備 Python、SQL、Excel、Google Analytics 等技能。\n5. 藍新資訊：在「專案工程師-MIS（楠梓科技園區；正職，非約聘）」的職缺中，要求具備 Windows、Linux、VMware 等技能。\n6. 中華網龍：在「遊戲測試-飄流幻境」的職缺中，要求具備遊戲測試與 BUG 管理經驗，但沒有特別提到 TensorFlow。\n7. 叡揚資訊：在「【2026 叡揚資訊校園徵才】AI 工程師」的職缺中，要求具備 Python、TensorFlow、深度學習等技能。\n8. 華電聯網：在「【2026 實習生／儲備人才招募計畫】資安實習生」的職缺中，要求具備 Python、Java 等能寫自動化工具的開發能力。\n9. 凱基證券：在「【2026 凱基證券數位科技人才培育計畫】軟體開發專才養成」的職缺中，要求具備 Python、TensorFlow、PyTorch 等技能。\n10. 聯合報：在「【戰略部】數據優化師(數據分析)」的職缺中，要求具備 Python、SQL、Excel、Google Analytics 等技能。\n11. 藍新資訊：在「專案工程師-MIS（楠梓科技園區；正職，非約聘）」的職缺中，要求具備 Windows、Linux、VMware 等技能。\n12. 中華網龍：在「遊戲測試-飄流幻境」的職缺中，要求具備遊戲測試與 BUG 管理經驗，但沒有特別提到 TensorFlow。\n13. 叡揚資訊：在「【2026 叡揚資訊校園徵才】AI 工程師」的職缺中，要求具備 Python、TensorFlow、深度學習等技能。\n14. 華電聯網：在「【2026 實習生／儲備人才招募計畫】資安實習生」的職缺中，要求具備 Python、Java 等能寫自動化工具的開發能力。\n15. 凱基證券：在「【2026 凱基證券數位科技人才培育計畫】軟體開發專才養成」的職缺中，要求具備 Python、TensorFlow、PyTorch 等技能。\n16. 聯合報：在「【戰略部】數據優化師(數據分析)」的職缺中，要求具備 Python、SQL、Excel、Google Analytics 等技能。\n17. 藍新資訊：在「專案工程師-MIS（楠梓科技園區；正職，非約聘）」的職缺中，要求具備 Windows、Linux、VMware 等技能。\n18. 中華網龍：在「遊戲測試-飄流幻境」的職缺中，要求具備遊戲測試與 BUG 管理經驗，但沒有特別提到 TensorFlow。\n19. 叡揚資訊：在「【2026 叡揚資訊校園徵才】AI 工程師」的職缺中，要求具備 Python、TensorFlow、深度學習等技能。\n20. 華電聯網：在「【2026 實習生／儲備人才招募計畫】資安實習生」的職缺中，要求具備 Python、Java 等能寫自動化工具的開發能力。\n21. 凱基證券：在「【2026 凱基證券數位科技人才培育計畫】軟體開發專才養成」的職缺中，要求具備 Python、TensorFlow、PyTorch 等技能。\n22. 聯合報：在「【戰略部】數據優化師(數據分析)」的職缺中，要求具備 Python、SQL、Excel、Google Analytics 等技能。\n23. 藍新資訊：在「專案工程師-MIS（楠梓科技園區；正職，非約聘）」的職缺中，要求具備 Windows、Linux、VMware 等技能。\n24. 中華網龍：在「遊戲測試-飄流幻境」的職缺中，要求具備遊戲測試與 BUG 管理經驗，但沒有特別提到 TensorFlow。\n25. 叡揚資訊：在「【2026 叡揚資訊校園徵才】AI 工程師」的職缺中，要求具備 Python、TensorFlow、深度學習等技能。\n26. 華電聯網：在「【2026 實習生／儲備人才招募計畫】資安實習生」的職缺中，要求具備 Python、Java 等能寫自動化工具的開發能力。\n27. 凱基證券：在「【2026 凱基證券數位科技人才培育計畫】軟體開發專才養成」的職缺中，要求具備 Python、TensorFlow、PyTorch 等技能。\n28. 聯合報：在「【戰略部】數據優化師(數據分析)」的職缺中，要求具備 Python、SQL、Excel、Google Analytics 等技能。\n29. 藍新資訊：在「專案工程師-MIS（楠梓科技園區；正職，非約聘）」的職缺中，要求具備 Windows、Linux、VMware 等技能。\n30. 中華網龍：在「遊戲測試-飄流幻境」的職缺中，要求具備遊戲測試與 BUG 管理經驗，但沒有特別提到 TensorFlow。\n31. 叡揚資訊：在「【2026 叡揚資訊校園徵才】AI 工程師」的職缺中，要求具備 Python、TensorFlow、深度學習等技能。\n32. 華電聯網：在「【2026 實習生／儲備人才招募計畫】資安實習生」的職缺中，要求具備 Python、Java 等能寫自動化工具的開發能力。\n33. 凱基證券：在「【2026 凱基證券數位科技人才培育計畫】軟體開發專才養成」的職缺中，要求具備 Python、TensorFlow、PyTorch 等技能。\n34. 聯合報：在「【戰略部】數據優化師(數據分析)」的職缺中，",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "神通資訊",
+     "title": "5. 職缺"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "中華網龍",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "凱基證券",
+     "title": "4. 職缺（AI／Python／後端／資料）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I108 LLM應用平台架構師（8b54k）"
+    },
+    {
+     "company": "聯合報",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > 新鮮人徵才計畫-資訊類（7lmd9）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "基本資料 > 官方公開的招募與培訓"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > AI前線部署工程師（8uol0）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 職稱清單"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【2026 凱基證券數位科技人才培育計畫】軟體開發專才養成（911o4）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【數據發展部】資料科學資深經理（93f7l）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > K016KBH_車載軟體工程師（104 職缺代碼 8zm4z）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "基本資料 > 官方公開的培訓與福利"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 【2026 實習生／儲備人才招募計畫】資安實習生（104 職缺代碼 909n9）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "業務與財務 > 凱基金控 2026 年度徵才方向"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 遊戲測試-飄流幻境（104 職缺代碼 873it）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【戰略部】數據優化師(數據分析)（7qtdo）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 專案工程師-MIS（楠梓科技園區；正職，非約聘）（97ftl）"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g098",
+   "set": "questions_heldout",
+   "question": "哪幾家公司找人時會看 Redis 經驗？",
+   "company": null,
+   "answerable": true,
+   "top_score": 0.4075673520565033,
+   "threshold_used": 0.153,
+   "search_status": "ok",
+   "detected_company": null,
+   "cross": true,
+   "answer": "根據所提供的段落，以下是在招募時會看 Redis 經驗的公司：\n\n1. 台灣大哥大：在「新鮮人徵才計畫-資訊類（7lmd9）」中，列出「加分：Redis」。\n2. 藍新資訊：在「職缺總覽」中，列出「加分：Redis」。\n3. 叡揚資訊：在「Java開發工程師 Full Stack developer（6vnww）」中，列出「加分：Redis」。\n4. 凱基證券：在「【資訊部】C# 全端技術工程師（92pjh）」中，列出「加分：Redis」。\n\n請注意，這些資訊是根據所提供的段落，並不代表這些公司在招募時會看 Redis 經驗。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > 新鮮人徵才計畫-資訊類（7lmd9）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > Java開發工程師 Full Stack developer(20022201B)（6vnww）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > [校園專區-台北]Java程式設計師（89d0n）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > C011CH2_後端開發工程師(java)（104 職缺代碼 8xzqd）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60196Y2_Java 工程師（104 職缺代碼 895jc）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I186 Node.js後端工程師（85n5t）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 系統工程師（新竹）（104 職缺代碼 6ggg2）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 數據系統開發工程師（JAVA）（8v5ma）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 儲存系統工程師（新竹）（104 職缺代碼 6jad5）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > AI應用遊戲工程師（104 職缺代碼 95dlu）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60176Y2_全端工程師（104 職缺代碼 9290o）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 數據應用工程師（8nf2t）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > AI 應用研發工程師（104 職缺代碼 9523j）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "4. 職缺（AI／Python／後端／資料）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > Unity3D 工程師-吞食天地M（104 職缺代碼 6okd8）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】Python系統程式設計師（7f0ui）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 資安檢測工程師（104 職缺代碼 7bebb）"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【戰略部】數據優化師(數據分析)（7qtdo）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】C# 全端技術工程師（92pjh）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "基本資料 > 據點配置與工程團隊"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g099",
+   "set": "questions_heldout",
+   "question": "哪些公司有提供員工宿舍可以住？",
+   "company": null,
+   "answerable": false,
+   "top_score": 0.31131190061569214,
+   "threshold_used": 0.153,
+   "search_status": "ok",
+   "detected_company": null,
+   "cross": true,
+   "answer": "根據所提供的資訊，目前沒有任何公司明確提供員工宿舍。以下是根據所提供的資訊，列出各公司福利與培訓的摘要：\n\n1. 叡揚資訊：\n   - 培訓：新人茶會、輔導員制度、量身訂作的職涯藍圖，以及資訊學院、經營管理學院、領導管理學院、行銷銷售學院。\n   - 福利：端午、中秋與年終獎金、員工分紅、傑出貢獻獎金、員工介紹獎金、生日假、國內外員旅補助、新人與年度健康檢查、家庭日、社團、軟體工程師節。\n   - 招募：徵才頁面提供 104 人力銀行公司頁的連結，另有實習生計畫與校園徵才資訊。\n\n2. 藍新資訊：\n   - 職缺：網路工程師（7ystn）。\n   - 工作內容：建置、定期維護網通與資安設備並排除故障，提供客戶技術諮詢，撰寫維護報告與報修紀錄，處理主管與客戶交辦的 1~3 項事項。\n   - 條件與技能：擅長工具 Checkpoint、Cisco、Firewall；技能 網路安全系統安裝維護、防火牆規劃管理、網路設備設定安裝。\n   - 證照：CCNA、CCNP、CCIE、CCSA NGX。\n   - 必備：1 年以上網路或資安設備經驗、專科以上、具網路或資安認證、可配合非上班日輪（直）班或出差。\n\n3. 華電聯網：\n   - 職缺：系統工程師－技術服務一部。\n   - 工作內容：負責系統相關專案的軟硬體維護。\n   - 條件與技能：要求 1 年以上相關經驗，或參加過電腦相關職訓班。\n   - 必備：具備 x86 伺服器（Dell／HP）建置與維護能力，以及虛擬化（vSphere／Hyper-V）系統建置與維護能力。\n\n4. 台灣大哥大：\n   - 基本資料：公司總部在信義區，核心理念是「創造最佳客戶使用經驗」，業務涵蓋通訊與媒體服務。\n   - 官網：提供「菁英招募」與「公司福利」入口，連到公司的人資系統。\n   - 最新消息：公司第 4 屆 D.E.E.P. Tech Day，展示 15 項 AI 成果，包括企業 AI 代理平台 MyAgent。\n\n5. 凱基證券：\n   - 基本資料：公司網頁未列出職缺，但提供「人力資源（加入我們）」區塊。\n   - 官網：提供「菁英招募」入口，連到公司的人資系統。\n   - 最新消息：公司通過主管機關的 DDoS 流量攻擊演練，員工資安訓練納入 deepfake、生成式 AI 與第三方供應商管理等議題。\n\n6. 中華網龍：\n   - 基本資料：公司網頁未列出職缺，但提供「人力資源（加入我們）」區塊。\n   - 官網：提供「菁英招募」入口，連到公司的人資系統。\n   - 最新消息：公司法說會說明 AI 已用在遊戲開發流程，涵蓋美術與企劃。\n\n7. 神通資訊：\n   - 基本資料：公司網頁未列出職缺，但提供「人才招募」區塊。\n   - 官網：提供「菁英招募」入口，連到公司的人資系統。\n   - 最新消息：公司高階主管圓桌論壇「超越 AI 的導入 邁向原生 AI 企業智慧」。\n\n8. 聯合報：\n   - 基本資料：公司網頁未列出職缺，但提供「菁英招募」入口。\n   - 官網：提供「菁英招募」入口，連到公司的人資系統。\n   - 最新消息：公司成立數據部門，推動數據驅動文化，用 BigQuery 產生的洞察來製作更吸引人的新聞內容。\n\n請注意，所提供的資訊並未提及員工宿舍。若有其他來源或更新資訊，建議再進一步查證。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "叡揚資訊",
+     "title": "基本資料 > 官方公開的培訓與福利"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 網路工程師（7ystn）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 系統工程師－技術服務一部（104 職缺代碼 8niie）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "基本資料 > 據點配置與工程團隊"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "基本資料 > 官網呈現的事業組成與徵才入口"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > [校園專區-台北]資安軟體導入助理工程師（89cyk）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 60186Y2_DevOps 工程師（104 職缺代碼 895j8）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > [校園專區]實習生-助理程式設計師(26110401)（89fmq）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 資安工程師－技術服務一部（104 職缺代碼 7z5cx）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "近一年新聞 > 官網公開的人力資源方向"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > D429 產業研究分析師/數據分析師（8xx70）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "4. 職缺（AI／Python／後端／資料）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "基本資料 > 官方公開的招募與培訓"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 【行動發展部】Android行動軟體開發工程師（8eulh）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "基本資料 > 分公司據點與服務空間"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "技術堆疊 > MyAgent 企業 AI 代理平台與工程師規模"
+    },
+    {
+     "company": "中華網龍",
+     "title": "基本資料 > 公司沿革與發展階段"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 數據系統開發工程師（JAVA）（8v5ma）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "技術堆疊 > 資安防護與 DDoS 防禦"
+    },
+    {
+     "company": "中華網龍",
+     "title": "技術堆疊 > AI 導入遊戲研發流程與玩法"
+    },
+    {
+     "company": "神通資訊",
+     "title": "近一年新聞 > 2026-08 與資策會 MIC 的高階主管論壇"
+    },
+    {
+     "company": "聯合報",
+     "title": "業務與財務 > 以數據製作內容與個人化推薦"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  },
+  {
+   "id": "g100",
+   "set": "questions_heldout",
+   "question": "哪些公司有每週只上四天班的制度？",
+   "company": null,
+   "answerable": false,
+   "top_score": 0.29822587966918945,
+   "threshold_used": 0.153,
+   "search_status": "ok",
+   "detected_company": null,
+   "cross": true,
+   "answer": "根據所提供的段落，以下是每週只上四天班的公司：\n\n1. 叡揚資訊：在「官方公開的培訓與福利」段落中，提到叡揚資訊提供彈性上下班時間，但沒有明確說明每週只上四天班。\n2. 聯合報：在「目前開放職缺」段落中，沒有提到每週只上四天班的制度。\n3. 華電聯網：在「目前開放職缺」段落中，沒有提到每週只上四天班的制度。\n4. 中華網龍：在「目前開放職缺」段落中，沒有提到每週只上四天班的制度。\n5. 凱基證券：在「業務與財務」段落中，沒有提到每週只上四天班的制度。\n6. 藍新資訊：在「目前開放職缺」段落中，沒有提到每週只上四天班的制度。\n7. 神通資訊：在「目前開放職缺」段落中，沒有提到每週只上四天班的制度。\n8. 台灣大哥大：在「目前開放職缺」段落中，沒有提到每週只上四天班的制度。\n\n請注意，這些資訊是根據所提供的段落，並沒有包含所有公司或所有職缺。此外，公司政策可能會隨時間改變，建議應徵者在申請職位前，先向公司確認。",
+   "answer_status": "ok",
+   "sources": [
+    {
+     "company": "叡揚資訊",
+     "title": "基本資料 > 官方公開的培訓與福利"
+    },
+    {
+     "company": "聯合報",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "華電聯網",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "聯合報",
+     "title": "目前開放職缺 > 系統分析師（84hd7）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "4. 職缺"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > P009PG1_系統分析師（月薪 38,000 以上版本）（104 職缺代碼 91pmr）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 職缺總覽"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > .NET 產品開發工程師(24052801)（8cgii）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "目前開放職缺 > 實習生（Java／AI／C/C++）（104 職缺代碼 8zd2t）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I66 Java應用系統工程師（803gw）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 系統工程師－技術服務一部（104 職缺代碼 8niie）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > D429 資深產業研究分析師/數據分析師（8y933）"
+    },
+    {
+     "company": "台灣大哥大",
+     "title": "目前開放職缺 > I162 科技服務管理暨維運工程師（8slgk）"
+    },
+    {
+     "company": "華電聯網",
+     "title": "目前開放職缺 > 【2026 實習生／儲備人才招募計畫】資安實習生（104 職缺代碼 909n9）"
+    },
+    {
+     "company": "聯合報",
+     "title": "1. 基本資料 > 1.1 法人關係（重點）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "目前開放職缺 > 網路工程師（7ystn）"
+    },
+    {
+     "company": "叡揚資訊",
+     "title": "目前開放職缺 > [校園專區]實習生-助理程式設計師(26110401)（89fmq）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "目前開放職缺 > 【資訊部】軟體開發工程師（8sf0e）"
+    },
+    {
+     "company": "中華網龍",
+     "title": "目前開放職缺 > 遊戲程式設計師-飄流幻境（104 職缺代碼 6fqjo）"
+    },
+    {
+     "company": "凱基證券",
+     "title": "4. 職缺（AI／Python／後端／資料）"
+    },
+    {
+     "company": "藍新資訊",
+     "title": "1. 基本資料 > 母公司／集團（有矛盾，要小心）"
+    },
+    {
+     "company": "神通資訊",
+     "title": "近一年新聞 > 2026-08 與資策會 MIC 的高階主管論壇"
+    },
+    {
+     "company": "凱基證券",
+     "title": "業務與財務 > 財富管理布局與瑞銀平台"
+    },
+    {
+     "company": "中華網龍",
+     "title": "技術堆疊 > AI 導入遊戲研發流程與玩法"
+    }
+   ],
+   "date": "2026-12-22",
+   "run": 1
+  }
+ ]
+}

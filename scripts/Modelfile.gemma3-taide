@@ -1,0 +1,25 @@
+# Ollama 匯入 Gemma-3-TAIDE-12b-Chat-2602 的 Q4_K_M（票 43）。轉檔步驟見 README「非中國模型版本」。
+# 在 job-rag 根目錄執行：ollama create gemma3-taide-12b -f scripts/Modelfile.gemma3-taide
+# 授權：gemma-version-taide-models-license-agreement（https://huggingface.co/taide/Gemma-3-TAIDE-12b-Chat-2602）
+FROM ../models/gguf/gemma3-taide-12b-Q4_K_M.gguf
+
+# 照模型附的 chat_template.jinja：system 併進第一則 user，中間空一行；<bos> 由 tokenizer 自動加
+TEMPLATE """{{- $sys := "" }}{{- $first := true }}
+{{- range .Messages }}
+{{- if eq .Role "system" }}{{ $sys = .Content }}
+{{- else if eq .Role "user" }}<start_of_turn>user
+{{ if and $first $sys }}{{ $sys }}
+
+{{ end }}{{ $first = false }}{{ .Content }}<end_of_turn>
+<start_of_turn>model
+{{ else if eq .Role "assistant" }}{{ .Content }}<end_of_turn>
+{{ end }}
+{{- end }}"""
+
+PARAMETER stop "<end_of_turn>"
+# 模型卡範例用 temperature 0.1；top_k、top_p 照 generation_config.json
+PARAMETER temperature 0.1
+PARAMETER top_k 64
+PARAMETER top_p 0.95
+# 跨公司題最多送 8 家 × 3 段；8192 在 12 GB 顯示卡放得下（Gemma 3 的滑動視窗讓 KV 快取變小）
+PARAMETER num_ctx 8192

@@ -1,0 +1,602 @@
+{
+ "sets": [
+  "questions",
+  "questions_real",
+  "questions_cross"
+ ],
+ "picked": {
+  "未指定公司": {
+   "n": 44,
+   "fallback": true,
+   "bge_threshold": 0.7,
+   "new_threshold": 0.875,
+   "agree": 39,
+   "new_blocked_answerable": [
+    "j08"
+   ],
+   "new_blocked_unanswerable": [
+    "u03",
+    "u07",
+    "u08",
+    "r14",
+    "r15",
+    "r16",
+    "r17",
+    "r18"
+   ],
+   "bge_blocked_answerable": [
+    "s11",
+    "r05"
+   ],
+   "bge_blocked_unanswerable": [
+    "u02",
+    "u03",
+    "u06",
+    "u07",
+    "u08",
+    "r14",
+    "r15",
+    "r16",
+    "r17",
+    "r18"
+   ]
+  },
+  "已指定公司": {
+   "n": 44,
+   "fallback": false,
+   "bge_threshold": 0.62,
+   "new_threshold": 0.839,
+   "agree": 44,
+   "new_blocked_answerable": [],
+   "new_blocked_unanswerable": [
+    "r18"
+   ],
+   "bge_blocked_answerable": [],
+   "bge_blocked_unanswerable": [
+    "r18"
+   ]
+  },
+  "跨公司": {
+   "n": 21,
+   "fallback": false,
+   "bge_threshold": 0.5,
+   "new_threshold": 0.817,
+   "agree": 19,
+   "new_blocked_answerable": [],
+   "new_blocked_unanswerable": [],
+   "bge_blocked_answerable": [
+    "r13",
+    "x06"
+   ],
+   "bge_blocked_unanswerable": []
+  }
+ },
+ "model": "e5-large",
+ "gates": [
+  0.875,
+  0.036,
+  0.817
+ ],
+ "rows": [
+  {
+   "set": "questions",
+   "id": "c01",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.6039233207702637,
+   "e5-large": 0.8777719736099243
+  },
+  {
+   "set": "questions",
+   "id": "c06",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.6041268110275269,
+   "e5-large": 0.8848778009414673
+  },
+  {
+   "set": "questions",
+   "id": "s01",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7353935241699219,
+   "e5-large": 0.8985806107521057
+  },
+  {
+   "set": "questions",
+   "id": "s03",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.8222157955169678,
+   "e5-large": 0.9321473836898804
+  },
+  {
+   "set": "questions",
+   "id": "s04",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7621409296989441,
+   "e5-large": 0.8958510160446167
+  },
+  {
+   "set": "questions",
+   "id": "s05",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7068629264831543,
+   "e5-large": 0.8769843578338623
+  },
+  {
+   "set": "questions",
+   "id": "s06",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7726492285728455,
+   "e5-large": 0.8916066884994507
+  },
+  {
+   "set": "questions",
+   "id": "s10",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7364605069160461,
+   "e5-large": 0.9059414863586426
+  },
+  {
+   "set": "questions",
+   "id": "s11",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.6398934125900269,
+   "e5-large": 0.884685754776001
+  },
+  {
+   "set": "questions",
+   "id": "s12",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7100093364715576,
+   "e5-large": 0.9100371599197388
+  },
+  {
+   "set": "questions",
+   "id": "s13",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7266532182693481,
+   "e5-large": 0.8925467133522034
+  },
+  {
+   "set": "questions",
+   "id": "s14",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7216624617576599,
+   "e5-large": 0.891965389251709
+  },
+  {
+   "set": "questions",
+   "id": "j01",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.8028680086135864,
+   "e5-large": 0.919228196144104
+  },
+  {
+   "set": "questions",
+   "id": "j02",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7490440011024475,
+   "e5-large": 0.899686336517334
+  },
+  {
+   "set": "questions",
+   "id": "j03",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.8468878269195557,
+   "e5-large": 0.886656641960144
+  },
+  {
+   "set": "questions",
+   "id": "j04",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7785974740982056,
+   "e5-large": 0.8990160226821899
+  },
+  {
+   "set": "questions",
+   "id": "j05",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7586582899093628,
+   "e5-large": 0.8820350170135498
+  },
+  {
+   "set": "questions",
+   "id": "j07",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.8241304755210876,
+   "e5-large": 0.9120270013809204
+  },
+  {
+   "set": "questions",
+   "id": "j08",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7367892861366272,
+   "e5-large": 0.848940372467041
+  },
+  {
+   "set": "questions",
+   "id": "j09",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7001402378082275,
+   "e5-large": 0.884113609790802
+  },
+  {
+   "set": "questions",
+   "id": "j10",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7519518136978149,
+   "e5-large": 0.9137718677520752
+  },
+  {
+   "set": "questions",
+   "id": "j11",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7528147101402283,
+   "e5-large": 0.9088690876960754
+  },
+  {
+   "set": "questions",
+   "id": "j12",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7698525190353394,
+   "e5-large": 0.9134717583656311
+  },
+  {
+   "set": "questions",
+   "id": "j13",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7370567917823792,
+   "e5-large": 0.9148313999176025
+  },
+  {
+   "set": "questions",
+   "id": "j14",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7848864793777466,
+   "e5-large": 0.9143186807632446
+  },
+  {
+   "set": "questions",
+   "id": "u02",
+   "group": "已指定公司",
+   "answerable": false,
+   "bge-m3": 0.6694580316543579,
+   "e5-large": 0.8838236331939697
+  },
+  {
+   "set": "questions",
+   "id": "u03",
+   "group": "已指定公司",
+   "answerable": false,
+   "bge-m3": 0.6505652666091919,
+   "e5-large": 0.8704628944396973
+  },
+  {
+   "set": "questions",
+   "id": "u06",
+   "group": "已指定公司",
+   "answerable": false,
+   "bge-m3": 0.6713786125183105,
+   "e5-large": 0.8875491619110107
+  },
+  {
+   "set": "questions",
+   "id": "u07",
+   "group": "已指定公司",
+   "answerable": false,
+   "bge-m3": 0.6646134853363037,
+   "e5-large": 0.8696187734603882
+  },
+  {
+   "set": "questions",
+   "id": "u08",
+   "group": "已指定公司",
+   "answerable": false,
+   "bge-m3": 0.6622501611709595,
+   "e5-large": 0.873157262802124
+  },
+  {
+   "set": "questions_real",
+   "id": "r01",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7575489282608032,
+   "e5-large": 0.8936407566070557
+  },
+  {
+   "set": "questions_real",
+   "id": "r02",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.754142165184021,
+   "e5-large": 0.9008493423461914
+  },
+  {
+   "set": "questions_real",
+   "id": "r03",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7409460544586182,
+   "e5-large": 0.8962240219116211
+  },
+  {
+   "set": "questions_real",
+   "id": "r04",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.721942663192749,
+   "e5-large": 0.8974041938781738
+  },
+  {
+   "set": "questions_real",
+   "id": "r05",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.6766982078552246,
+   "e5-large": 0.8778528571128845
+  },
+  {
+   "set": "questions_real",
+   "id": "r06",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7397071123123169,
+   "e5-large": 0.9191858768463135
+  },
+  {
+   "set": "questions_real",
+   "id": "r07",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7416121959686279,
+   "e5-large": 0.8955628275871277
+  },
+  {
+   "set": "questions_real",
+   "id": "r08",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.790584921836853,
+   "e5-large": 0.9116650223731995
+  },
+  {
+   "set": "questions_real",
+   "id": "r09",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7507879734039307,
+   "e5-large": 0.8910907506942749
+  },
+  {
+   "set": "questions_real",
+   "id": "r10",
+   "group": "已指定公司",
+   "answerable": true,
+   "bge-m3": 0.7595269680023193,
+   "e5-large": 0.910042405128479
+  },
+  {
+   "set": "questions_real",
+   "id": "r11",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.6109200716018677,
+   "e5-large": 0.8712824583053589
+  },
+  {
+   "set": "questions_real",
+   "id": "r12",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.6252697706222534,
+   "e5-large": 0.8592132925987244
+  },
+  {
+   "set": "questions_real",
+   "id": "r13",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.4168410897254944,
+   "e5-large": 0.8390100002288818
+  },
+  {
+   "set": "questions_real",
+   "id": "r14",
+   "group": "已指定公司",
+   "answerable": false,
+   "bge-m3": 0.6282995343208313,
+   "e5-large": 0.847074031829834
+  },
+  {
+   "set": "questions_real",
+   "id": "r15",
+   "group": "已指定公司",
+   "answerable": false,
+   "bge-m3": 0.6519021987915039,
+   "e5-large": 0.8685957193374634
+  },
+  {
+   "set": "questions_real",
+   "id": "r16",
+   "group": "已指定公司",
+   "answerable": false,
+   "bge-m3": 0.6573699712753296,
+   "e5-large": 0.8536601662635803
+  },
+  {
+   "set": "questions_real",
+   "id": "r17",
+   "group": "已指定公司",
+   "answerable": false,
+   "bge-m3": 0.6602019667625427,
+   "e5-large": 0.8568195104598999
+  },
+  {
+   "set": "questions_real",
+   "id": "r18",
+   "group": "已指定公司",
+   "answerable": false,
+   "bge-m3": 0.513980507850647,
+   "e5-large": 0.8316162824630737
+  },
+  {
+   "set": "questions_real",
+   "id": "r19",
+   "group": "已指定公司",
+   "answerable": false,
+   "bge-m3": 0.7309714555740356,
+   "e5-large": 0.9084905982017517
+  },
+  {
+   "set": "questions_real",
+   "id": "r20",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.5002637505531311,
+   "e5-large": 0.8181171417236328
+  },
+  {
+   "set": "questions_cross",
+   "id": "x01",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.5439647436141968,
+   "e5-large": 0.8612666726112366
+  },
+  {
+   "set": "questions_cross",
+   "id": "x02",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.5707818269729614,
+   "e5-large": 0.8548874855041504
+  },
+  {
+   "set": "questions_cross",
+   "id": "x03",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.6403940916061401,
+   "e5-large": 0.8815873861312866
+  },
+  {
+   "set": "questions_cross",
+   "id": "x04",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.542574942111969,
+   "e5-large": 0.8357099294662476
+  },
+  {
+   "set": "questions_cross",
+   "id": "x05",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.5898412466049194,
+   "e5-large": 0.8534835577011108
+  },
+  {
+   "set": "questions_cross",
+   "id": "x06",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.48392388224601746,
+   "e5-large": 0.8339524269104004
+  },
+  {
+   "set": "questions_cross",
+   "id": "x07",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.6415702104568481,
+   "e5-large": 0.8878186345100403
+  },
+  {
+   "set": "questions_cross",
+   "id": "x08",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.6617488861083984,
+   "e5-large": 0.891135573387146
+  },
+  {
+   "set": "questions_cross",
+   "id": "x09",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.6005944013595581,
+   "e5-large": 0.8543934226036072
+  },
+  {
+   "set": "questions_cross",
+   "id": "x10",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.539951741695404,
+   "e5-large": 0.852238118648529
+  },
+  {
+   "set": "questions_cross",
+   "id": "x11",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.6224963665008545,
+   "e5-large": 0.875057578086853
+  },
+  {
+   "set": "questions_cross",
+   "id": "x12",
+   "group": "跨公司",
+   "answerable": true,
+   "bge-m3": 0.5666514039039612,
+   "e5-large": 0.8663245439529419
+  },
+  {
+   "set": "questions_cross",
+   "id": "u01",
+   "group": "跨公司",
+   "answerable": false,
+   "bge-m3": 0.517454981803894,
+   "e5-large": 0.8203110694885254
+  },
+  {
+   "set": "questions_cross",
+   "id": "u02",
+   "group": "跨公司",
+   "answerable": false,
+   "bge-m3": 0.5278022289276123,
+   "e5-large": 0.841180145740509
+  },
+  {
+   "set": "questions_cross",
+   "id": "u03",
+   "group": "跨公司",
+   "answerable": false,
+   "bge-m3": 0.5133603811264038,
+   "e5-large": 0.8511435389518738
+  }
+ ]
+}

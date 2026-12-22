@@ -263,12 +263,13 @@ def _bm25(root: str):
     return pool, (BM25Okapi([_tok(s["_index"]) for s in pool]) if pool else None)
 
 
-METHODS = ("bm25", "bge-small-zh", "bge-m3", "e5-large", "hybrid")
+METHODS = ("bm25", "bge-small-zh", "bge-m3", "e5-large", "hybrid")  # eval/results_methods.txt 比較過的五種；gemma-taide 只在 MODELS（票 43）
 # 方式 -> (models/ 下的資料夾, 查詢前綴, 段落前綴)
 MODELS = {
     "bge-small-zh": ("bge-small-zh-v1.5", "", ""),
     "bge-m3": ("bge-m3", "", ""),
     "e5-large": ("multilingual-e5-large", "query: ", "passage: "),
+    "gemma-taide": ("embeddinggemma-GTAIDE-300m-2605", "", "title: none | text: "),  # 前綴照模型卡：查詢直接編碼、文件用 encode_document 的 prompt
 }
 RRF_K = 60
 
@@ -352,16 +353,23 @@ def _rank_vector(root, method, question, company):
 # 查無門檻：最高分低於它就回查無。用 bge-m3 的相似度（越高越像）；混合也用 bge-m3 的最高分判斷，
 # 因為混合自己的 RRF 分數只看名次、不代表有多像。BM25 等其他方式沒做門檻。
 # 值由 eval 的 30 題挑出（沒有獨立測試題），見 eval/results_methods.txt。
-NOT_FOUND_THRESHOLD = 0.700
-SCOPED_DROP = 0.08  # 已指定公司時，門檻比 NOT_FOUND_THRESHOLD 低這麼多（0.700 → 0.620）：範圍只剩一家，低分段落交給答案層判斷（沒寫就回「查無」）。依據見 eval/results_scoped.txt（小樣本、偏樂觀）
-GATED = ("bge-m3", "hybrid")
+# 嵌入模型可切換：JOB_RAG_EMBED=bge-m3（預設，原本的設定）、e5-large（intfloat/multilingual-e5-large）或 gemma-taide（taide/embeddinggemma-GTAIDE-300m-2605）；後兩個是非中國大陸模型。
+# 門檻是相似度的值，各模型的分數尺度不同，所以每個模型各有一組 (未指定公司門檻, 已指定公司降多少, 跨公司門檻)。
+# e5-large、gemma-taide 的值由 eval/calibrate_gates.py 在調參題（不含獨立測試題）上挑出，見 eval/results_gates_<模型>.txt。
+GATES = {"bge-m3": (0.700, 0.08, 0.50), "e5-large": (0.875, 0.036, 0.817), "gemma-taide": (0.475, 0.14, 0.153)}
+EMBED = os.environ.get("JOB_RAG_EMBED", "bge-m3")
+if EMBED not in GATES:
+    raise ValueError(f"JOB_RAG_EMBED 只能是 {'、'.join(GATES)}，收到 {EMBED}")
+NOT_FOUND_THRESHOLD = GATES[EMBED][0]
+SCOPED_DROP = GATES[EMBED][1]  # 已指定公司時，門檻比 NOT_FOUND_THRESHOLD 低這麼多（0.700 → 0.620）：範圍只剩一家，低分段落交給答案層判斷（沒寫就回「查無」）。依據見 eval/results_scoped.txt（小樣本、偏樂觀）
+GATED = (EMBED, "hybrid")
 
 
-def gate_score(question: str, method: str = "bge-m3", company: str | None = None, corpus=None, mode: str = "demo") -> float | None:
-    """查無判斷用的最高分：bge-m3 與混合是 bge-m3 的最高相似度；其他方式沒做門檻回 None。"""
+def gate_score(question: str, method: str = EMBED, company: str | None = None, corpus=None, mode: str = "demo") -> float | None:
+    """查無判斷用的最高分：現用嵌入模型（EMBED）與混合是 EMBED 的最高相似度；其他方式沒做門檻回 None。"""
     if method not in GATED:
         return None
-    _, ranked = _rank_vector(_root(corpus, mode), "bge-m3", question, company)
+    _, ranked = _rank_vector(_root(corpus, mode), EMBED, question, company)
     return ranked[0][1] if ranked else None
 
 
@@ -419,7 +427,7 @@ def _dedupe(pool, ranked):
     return kept
 
 
-DEFAULT_METHOD, DEFAULT_K = "bge-m3", 5  # 預設檢索方式與取前幾段（介面與 /about 都讀這兩個）
+DEFAULT_METHOD, DEFAULT_K = EMBED, 5  # 預設檢索方式與取前幾段（介面與 /about 都讀這兩個）
 
 
 def search(question: str, method: str = DEFAULT_METHOD, company: str | None = None,
@@ -428,7 +436,7 @@ def search(question: str, method: str = DEFAULT_METHOD, company: str | None = No
     """排序後的公開事實段落。排除段落在載入時就丟了，候選池根本沒有它們。
     查無（最高分低於 NOT_FOUND_THRESHOLD）回空串列；gate=False 不套門檻（評分用）。
     detect：沒指定 company 時，問句只含一家公司名就只搜那家。dedupe：合併重複段落，結果多一個 also_in。"""
-    if method not in METHODS:
+    if method not in METHODS and method not in MODELS:
         raise ValueError(f"未支援的檢索方式：{method}")
     root = _root(corpus, mode)
     if detect and not company:
@@ -440,7 +448,7 @@ def search(question: str, method: str = DEFAULT_METHOD, company: str | None = No
         pool, ranked = _rank_bm25(root, question, company)
     elif method == "hybrid":
         pool, rb = _rank_bm25(root, question, company)
-        _, rv = _rank_vector(root, "bge-m3", question, company)
+        _, rv = _rank_vector(root, EMBED, question, company)
         ranked, top = rrf([[i for i, _ in rb], [i for i, _ in rv]]), (rv[0][1] if rv else None)
     else:
         pool, ranked = _rank_vector(root, method, question, company)
@@ -455,7 +463,7 @@ def search(question: str, method: str = DEFAULT_METHOD, company: str | None = No
 
 # 跨公司提問（票 31）。每家公司各取 PER_COMPANY 段；預設值由 eval/results_cross.txt 的 1／2／3 段比較決定。
 PER_COMPANY = 3  # 1／2／3 段涵蓋率 0.709／0.804／0.887（eval/results_cross.txt；11/18 改用混合挑段前是 0.530／0.731／0.794）；端到端單次比較（eval_per3/summary.md）：3 段多送約 2100 token、延遲幾乎沒差，11 題中 3 題較完整、1 題出現來源沒有的說法。使用者決定取 3
-CROSS_FLOOR = 0.50  # 跨公司的查無常數：全部段落的最高分低於它才回 low。11/18 由 0.534 降到 0.50（離線試算：新 10 題通過 3→6；沒答案題檢索層放行，靠答案層拒答）。偏樂觀，值與挑法見 eval/results_cross.txt
+CROSS_FLOOR = GATES[EMBED][2]  # 跨公司的查無常數：全部段落的最高分低於它才回 low。11/18 由 0.534 降到 0.50（離線試算：新 10 題通過 3→6；沒答案題檢索層放行，靠答案層拒答）。偏樂觀，值與挑法見 eval/results_cross.txt
 _CROSS_WORDS = re.compile(
     "哪一?[間家]|哪些公司|哪個公司|哪幾[間家]|各家|所有公司|全部公司|每[一]?家|優先投|推薦哪|"
     "(?:比較|最)(?:好|高|低|多|少|大|適合|值得|推薦|優先)|哪.{0,3}比較|"
@@ -481,7 +489,7 @@ def cross_search(question: str, per: int | None = None, corpus=None, mode: str =
     展示模式只看公開索引；自用模式才含自用段落。"""
     per = PER_COMPANY if per is None else per
     root = _root(corpus, mode)
-    pool, ranked = _rank_vector(root, "bge-m3", question, None)
+    pool, ranked = _rank_vector(root, EMBED, question, None)
     _, rb = _rank_bm25(root, question, None)
     ok = lambda i: pool[i]["company"] != GENERAL and (companies is None or pool[i]["company"] in companies)
     sim = dict(ranked)

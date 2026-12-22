@@ -1,0 +1,669 @@
+{
+ "generator": "Gemma-3-TAIDE-12b-Chat-2602（Q4_K_M）",
+ "embed": "embeddinggemma-GTAIDE-300m-2605",
+ "judge": "Claude Sonnet 5.5（claude -p）",
+ "judge_embed": "bge-m3（評分工具，與舊版同一把尺）",
+ "n_answerable": 82,
+ "n_scored": 76,
+ "gated": [
+  "g040"
+ ],
+ "model_not_found": [],
+ "answer_failed": [
+  "g008",
+  "g020",
+  "g048",
+  "g062",
+  "g072"
+ ],
+ "answered": 76,
+ "uncited": [
+  "g007",
+  "g009",
+  "g026",
+  "g029",
+  "g035",
+  "g041",
+  "g042",
+  "g045",
+  "g047",
+  "g049",
+  "g050",
+  "g051",
+  "g052",
+  "g053",
+  "g058",
+  "g060",
+  "g063",
+  "g064",
+  "g074",
+  "g079",
+  "g080",
+  "g084",
+  "g085",
+  "g086",
+  "g089",
+  "g090",
+  "g091",
+  "g092",
+  "g093",
+  "g094",
+  "g095",
+  "g097",
+  "g098"
+ ],
+ "unanswerable_refused": "5/18",
+ "unanswerable_failed": [
+  "g055",
+  "g065"
+ ],
+ "unanswerable_answered": [
+  "g010",
+  "g011",
+  "g021",
+  "g022",
+  "g032",
+  "g033",
+  "g043",
+  "g044",
+  "g087",
+  "g099",
+  "g100"
+ ],
+ "old_side": {
+  "gated": [
+   "g005",
+   "g029",
+   "g037",
+   "g038",
+   "g083",
+   "g089",
+   "g091",
+   "g093",
+   "g095",
+   "g096",
+   "g098"
+  ],
+  "model_not_found": [
+   "g030",
+   "g097"
+  ],
+  "answer_failed": [],
+  "answered": 69,
+  "uncited": [],
+  "unanswerable_refused": "17/18",
+  "unanswerable_failed": [],
+  "unanswerable_answered": [
+   "g033"
+  ]
+ },
+ "context_mismatch": [],
+ "judge_failed": [],
+ "stats": {
+  "faithfulness": {
+   "n": 76,
+   "mean": 0.7967145549876145,
+   "ci95": [
+    0.7298371541599096,
+    0.8571350132495648
+   ]
+  },
+  "answer_relevancy": {
+   "n": 76,
+   "mean": 0.8351382984568207,
+   "ci95": [
+    0.789656232031263,
+    0.8739511822192845
+   ]
+  }
+ },
+ "manual": {
+  "不可回答題給了答案的 11 題": "9 題實際上是拒答，只是沒照提示只回「查無」兩字（g010、g011、g021、g022、g032、g033、g043、g087、g099）；g100 每家都寫「沒有提到」，開頭卻寫「以下是每週只上四天班的公司」，前後矛盾；g044 說神通資訊「提供員工生育補助」，沒有回語料核對，可能無依據。照字面規則（只回查無才算拒答）是 5/18；把語意上的拒答也算進去約 14/18。DeepSeek 版的 17/18 是照字面規則算的。",
+  "生成失敗的 7 題": "g008 直接呼叫 Ollama 重跑：同兩句話一直重複，直到上下文 8192 token 用滿（finish_reason=length，輸出 6515 token）。g020、g048、g062、g065 同樣是評估程式等 90 秒沒回應，推測是同樣的重複輸出（沒有逐題重跑）。g055、g072 引用了不存在的段落編號（g055 一路編到 [175]），被引用檢查擋下。",
+  "忠實度低的題（只看了 g038、g026）": "g038 同一句話對 5 個段落各重寫一次，還把兩件事（MiEcoMatrix 與 MiCart）混成一句；g026 在段落之外加了一般常識（招募、績效、薪資…）。其餘 27 題沒有逐題看。"
+ },
+ "old": {
+  "faithfulness": {
+   "n": 69,
+   "mean": 0.9824091577399706
+  },
+  "answer_relevancy": {
+   "n": 69,
+   "mean": 0.8240632868119369
+  }
+ },
+ "per_question": [
+  {
+   "id": "g001",
+   "question": "台灣大哥大E161系統維運工程師一般年薪多少？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9961173911696853,
+   "error": null
+  },
+  {
+   "id": "g002",
+   "question": "台灣大哥大HIPO資訊招募高中畢業能報嗎？",
+   "faithfulness": 0.5555555555555556,
+   "answer_relevancy": 0.7748843170429541,
+   "error": null
+  },
+  {
+   "id": "g003",
+   "question": "台灣大哥大總部落在台北哪一區？",
+   "faithfulness": 0.9,
+   "answer_relevancy": 0.5955958690468762,
+   "error": null
+  },
+  {
+   "id": "g004",
+   "question": "台灣大哥大MyAgent底層核心叫什麼？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.5327417374861463,
+   "error": null
+  },
+  {
+   "id": "g005",
+   "question": "台灣大哥大OP開店包主要賣給哪類企業？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9400146558530117,
+   "error": null
+  },
+  {
+   "id": "g006",
+   "question": "台灣大哥大2026年打算花多少資本預算？",
+   "faithfulness": 0.9444444444444444,
+   "answer_relevancy": 0.846150105618336,
+   "error": null
+  },
+  {
+   "id": "g007",
+   "question": "台灣大哥大2026年找誰合作手機直連衛星？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.7496032947766361,
+   "error": null
+  },
+  {
+   "id": "g009",
+   "question": "台灣大哥大哪些職缺要開發FreeSWITCH？",
+   "faithfulness": 0.7777777777777778,
+   "answer_relevancy": 0.9443851231711218,
+   "error": null
+  },
+  {
+   "id": "g012",
+   "question": "聯合報新聞部前端開發工程師月薪開多少？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9957256014701036,
+   "error": null
+  },
+  {
+   "id": "g013",
+   "question": "聯合報產品分析中心助理數據分析師要什麼學位？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.8959290597703978,
+   "error": null
+  },
+  {
+   "id": "g014",
+   "question": "聯合報演算法工程師每天去哪裡上班？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.7793274049133379,
+   "error": null
+  },
+  {
+   "id": "g015",
+   "question": "聯合報哪年開始賣數位訂閱？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.7390787471475208,
+   "error": null
+  },
+  {
+   "id": "g016",
+   "question": "聯合報登記的資本金有多少？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9957119559402255,
+   "error": null
+  },
+  {
+   "id": "g017",
+   "question": "聯合報自動抓錯字的新聞平台是哪家公司做的？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.7858294231957781,
+   "error": null
+  },
+  {
+   "id": "g018",
+   "question": "聯合報今年七月起引進哪家美國報紙的內容？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.6390652962743774,
+   "error": null
+  },
+  {
+   "id": "g019",
+   "question": "聯合報哪些職位的辦公室在信義區？",
+   "faithfulness": 0.6,
+   "answer_relevancy": 0.0,
+   "error": null
+  },
+  {
+   "id": "g023",
+   "question": "叡揚資訊的 API 治理系統工程師月薪開多少？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.637157331190953,
+   "error": null
+  },
+  {
+   "id": "g024",
+   "question": "叡揚資訊的資安顧問至少要拿到什麼學位？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9648389302072705,
+   "error": null
+  },
+  {
+   "id": "g025",
+   "question": "叡揚資訊的高雄研發據點在哪一區？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.970519762646319,
+   "error": null
+  },
+  {
+   "id": "g026",
+   "question": "叡揚資訊的 Radar 是幫企業管哪一塊？",
+   "faithfulness": 0.14285714285714285,
+   "answer_relevancy": 0.7937778452462089,
+   "error": null
+  },
+  {
+   "id": "g027",
+   "question": "叡揚資訊2025年研發花費占收入百分之多少？",
+   "faithfulness": 0.5,
+   "answer_relevancy": 0.9785941690004331,
+   "error": null
+  },
+  {
+   "id": "g028",
+   "question": "叡揚資訊2026年五月活動誰談多代理協作？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.6753743246731201,
+   "error": null
+  },
+  {
+   "id": "g029",
+   "question": "叡揚資訊的 BizForm 要接哪種代理協定？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.6594228793468752,
+   "error": null
+  },
+  {
+   "id": "g030",
+   "question": "叡揚資訊有哪些按小時計酬的職缺？",
+   "faithfulness": 0.7333333333333333,
+   "answer_relevancy": 0.9648142682532331,
+   "error": null
+  },
+  {
+   "id": "g031",
+   "question": "叡揚資訊哪些職缺月薪下限剛好三萬八？",
+   "faithfulness": 0.5,
+   "answer_relevancy": 0.5020825612829608,
+   "error": null
+  },
+  {
+   "id": "g034",
+   "question": "神通資訊資料庫工程師月薪從多少起？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9046187929041963,
+   "error": null
+  },
+  {
+   "id": "g035",
+   "question": "神通資訊的 DevOps 工程師最低要什麼學位？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9741534596589241,
+   "error": null
+  },
+  {
+   "id": "g036",
+   "question": "神通資訊七月展出的伺服器用哪款處理器？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.848307592791315,
+   "error": null
+  },
+  {
+   "id": "g037",
+   "question": "神通資訊讓旅客自助過關的系統叫什麼？",
+   "faithfulness": 0.9047619047619048,
+   "answer_relevancy": 0.6235742561378912,
+   "error": null
+  },
+  {
+   "id": "g038",
+   "question": "神通資訊的護理行動車在哪家醫院啟用？",
+   "faithfulness": 0.0,
+   "answer_relevancy": 0.5149499716207263,
+   "error": null
+  },
+  {
+   "id": "g039",
+   "question": "神通資訊員工裡做技術的大概占幾成？",
+   "faithfulness": 0.8,
+   "answer_relevancy": 0.0,
+   "error": null
+  },
+  {
+   "id": "g041",
+   "question": "神通資訊有哪些專做網頁前端的職缺？",
+   "faithfulness": 0.25,
+   "answer_relevancy": 0.9160887259301619,
+   "error": null
+  },
+  {
+   "id": "g042",
+   "question": "神通資訊有哪些專門找軟體毛病的職缺？",
+   "faithfulness": 0.42857142857142855,
+   "answer_relevancy": 0.9288987349982886,
+   "error": null
+  },
+  {
+   "id": "g045",
+   "question": "藍新資訊的網路工程師一個月能領多少？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9530499233939658,
+   "error": null
+  },
+  {
+   "id": "g046",
+   "question": "藍新資訊的 AI 平台工程師最低要讀到哪？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9259362721387917,
+   "error": null
+  },
+  {
+   "id": "g047",
+   "question": "藍新資訊在高雄的辦公室落在哪一區？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9965005215380701,
+   "error": null
+  },
+  {
+   "id": "g049",
+   "question": "藍新資訊把技術服務分成幾大類？",
+   "faithfulness": 0.9705882352941176,
+   "answer_relevancy": 0.7415109170263346,
+   "error": null
+  },
+  {
+   "id": "g050",
+   "question": "藍新資訊二〇二六年第三季每股賺多少？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9612053618088298,
+   "error": null
+  },
+  {
+   "id": "g051",
+   "question": "藍新資訊何時在官網加了給股東看的專區？",
+   "faithfulness": 0.5,
+   "answer_relevancy": 0.7995126886040992,
+   "error": null
+  },
+  {
+   "id": "g052",
+   "question": "藍新資訊有哪些 AI 工程師職缺？",
+   "faithfulness": 0.9444444444444444,
+   "answer_relevancy": 0.97102958361145,
+   "error": null
+  },
+  {
+   "id": "g053",
+   "question": "藍新資訊在大安區有哪些駐點工程師缺？",
+   "faithfulness": 0.9,
+   "answer_relevancy": 0.9657566677458173,
+   "error": null
+  },
+  {
+   "id": "g056",
+   "question": "凱基證券軟體開發工程師薪水底線多少？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9894107716475965,
+   "error": null
+  },
+  {
+   "id": "g057",
+   "question": "凱基證券Python系統程式設計師最低要什麼學位？",
+   "faithfulness": 0.75,
+   "answer_relevancy": 0.8986142835409994,
+   "error": null
+  },
+  {
+   "id": "g058",
+   "question": "凱基證券資深系統分析師在哪上班？",
+   "faithfulness": 0.5,
+   "answer_relevancy": 0.9733856254314013,
+   "error": null
+  },
+  {
+   "id": "g059",
+   "question": "凱基證券新核心靠哪套容器平台運作？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.7290192201805533,
+   "error": null
+  },
+  {
+   "id": "g060",
+   "question": "凱基證券的凱富理財平台由哪家協助導入？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9928002973460713,
+   "error": null
+  },
+  {
+   "id": "g061",
+   "question": "凱基證券三年聯貸最多能借多少錢？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9956698067066522,
+   "error": null
+  },
+  {
+   "id": "g063",
+   "question": "凱基證券哪些缺需要用 C++ 寫程式？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9354008430228219,
+   "error": null
+  },
+  {
+   "id": "g064",
+   "question": "凱基證券數位創新部現在招哪些人？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.7555803506705333,
+   "error": null
+  },
+  {
+   "id": "g067",
+   "question": "華電聯網夜班資安監控工程師月薪落在哪？",
+   "faithfulness": 0.2,
+   "answer_relevancy": 0.9871798880843766,
+   "error": null
+  },
+  {
+   "id": "g068",
+   "question": "華電聯網桃園整合服務部系統工程師在哪辦公？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9885205591861413,
+   "error": null
+  },
+  {
+   "id": "g069",
+   "question": "華電聯網資安檢測工程師最低要什麼學位？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9786422478777959,
+   "error": null
+  },
+  {
+   "id": "g070",
+   "question": "華電聯網 FaceKey 靠哪種演算法認人？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.8349044450981298,
+   "error": null
+  },
+  {
+   "id": "g071",
+   "question": "華電聯網把資安生意交給哪家子公司主導？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9260546029967863,
+   "error": null
+  },
+  {
+   "id": "g073",
+   "question": "華電聯網成立碩維時砸了多少資金？",
+   "faithfulness": 0.9,
+   "answer_relevancy": 0.5932474749102553,
+   "error": null
+  },
+  {
+   "id": "g074",
+   "question": "華電聯網在新竹有哪些技術職缺？",
+   "faithfulness": 0.8,
+   "answer_relevancy": 0.9813150537149938,
+   "error": null
+  },
+  {
+   "id": "g075",
+   "question": "華電聯網哪些職缺會做車聯網開發？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9677099744402072,
+   "error": null
+  },
+  {
+   "id": "g078",
+   "question": "中華網龍AI應用遊戲工程師月薪落在哪？",
+   "faithfulness": 0.8,
+   "answer_relevancy": 0.9582411497108563,
+   "error": null
+  },
+  {
+   "id": "g079",
+   "question": "中華網龍飄流幻境遊戲測試最低要什麼學位？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9060722976568633,
+   "error": null
+  },
+  {
+   "id": "g080",
+   "question": "中華網龍登記在哪個行政區？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9670204931496604,
+   "error": null
+  },
+  {
+   "id": "g081",
+   "question": "中華網龍2026年十月營業額多少？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.765124369510113,
+   "error": null
+  },
+  {
+   "id": "g082",
+   "question": "中華網龍把吞食天地3放置版交給哪隊開發？",
+   "faithfulness": 0.4444444444444444,
+   "answer_relevancy": 0.7320269094160717,
+   "error": null
+  },
+  {
+   "id": "g083",
+   "question": "中華網龍的GAB提領走哪條鏈？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.5149451845618809,
+   "error": null
+  },
+  {
+   "id": "g084",
+   "question": "中華網龍飄流幻境二十週年展哪天辦？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9725499598994528,
+   "error": null
+  },
+  {
+   "id": "g085",
+   "question": "中華網龍有哪些軟體相關工作能投？",
+   "faithfulness": 0.6923076923076923,
+   "answer_relevancy": 0.8580222956666637,
+   "error": null
+  },
+  {
+   "id": "g086",
+   "question": "中華網龍哪些職缺是做飄流幻境的？",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.8779328756024927,
+   "error": null
+  },
+  {
+   "id": "g089",
+   "question": "哪幾家公司徵才會看 React 的底子？",
+   "faithfulness": 0.3793103448275862,
+   "answer_relevancy": 0.9033823150004419,
+   "error": null
+  },
+  {
+   "id": "g090",
+   "question": "懂 Docker 能投哪幾家公司的職缺？",
+   "faithfulness": 0.8333333333333334,
+   "answer_relevancy": 0.8596435208380336,
+   "error": null
+  },
+  {
+   "id": "g091",
+   "question": "哪幾家公司找懂 TypeScript 的人？",
+   "faithfulness": 0.35294117647058826,
+   "answer_relevancy": 0.9598700367190961,
+   "error": null
+  },
+  {
+   "id": "g092",
+   "question": "哪幾家的徵才條件提到亞馬遜雲經驗？",
+   "faithfulness": 0.2857142857142857,
+   "answer_relevancy": 0.8954089240071793,
+   "error": null
+  },
+  {
+   "id": "g093",
+   "question": "哪幾家公司的技術方向有碰到 MCP？",
+   "faithfulness": 0.5714285714285714,
+   "answer_relevancy": 0.8728133651768623,
+   "error": null
+  },
+  {
+   "id": "g094",
+   "question": "會 FastAPI 可以留意哪幾家的工作？",
+   "faithfulness": 0.3333333333333333,
+   "answer_relevancy": 0.8817579102020133,
+   "error": null
+  },
+  {
+   "id": "g095",
+   "question": "哪幾家徵才會看 PostgreSQL 能力？",
+   "faithfulness": 0.5,
+   "answer_relevancy": 0.8959354047930005,
+   "error": null
+  },
+  {
+   "id": "g096",
+   "question": "哪幾家公司有做程式建置和上線的自動化？",
+   "faithfulness": 0.125,
+   "answer_relevancy": 0.9247079871920963,
+   "error": null
+  },
+  {
+   "id": "g097",
+   "question": "熟 TensorFlow 能留意哪幾家徵才？",
+   "faithfulness": 0.4444444444444444,
+   "answer_relevancy": 0.8402753322279942,
+   "error": null
+  },
+  {
+   "id": "g098",
+   "question": "哪幾家公司找人時會看 Redis 經驗？",
+   "faithfulness": 0.2857142857142857,
+   "answer_relevancy": 0.9754893818995513,
+   "error": null
+  }
+ ]
+}

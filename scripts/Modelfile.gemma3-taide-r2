@@ -1,0 +1,8 @@
+# 票 43 第二輪選定的生成參數（只在調參題組比較過，見 eval/results_tune_taide.txt 的 h01）。
+# 先照 scripts/Modelfile.gemma3-taide 建好 gemma3-taide-12b，再執行：ollama create gemma3-taide-12b-r2 -f scripts/Modelfile.gemma3-taide-r2
+# 提示詞另外用環境變數 JOB_RAG_PROMPT=gemma2 選。授權：gemma-version-taide-models-license-agreement
+FROM gemma3-taide-12b
+# 沿用 temperature 0.1、top_k 64、top_p 0.95、num_ctx 8192、stop <end_of_turn>（模板只有這一個 stop）
+# 第一輪有 7/100 題重複輸出到逾時；repeat_penalty 1.1 抑制重複，num_predict 1536 讓重複的答案提早停（answer.py 會擋下 finish_reason=length）
+PARAMETER repeat_penalty 1.1
+PARAMETER num_predict 1536
